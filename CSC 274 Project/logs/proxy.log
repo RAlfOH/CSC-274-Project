@@ -1,0 +1,1821 @@
+[2026-04-23 09:38:58] [INFO  ] Cache initialised (TTL=60s, max=100 entries)
+[2026-04-23 09:38:59] [INFO  ] Admin panel started on http://127.0.0.1:8080
+[2026-04-23 09:38:59] [INFO  ] =======================================================
+[2026-04-23 09:38:59] [INFO  ] Proxy server listening on port 8888
+[2026-04-23 09:38:59] [INFO  ] Set your browser proxy to:  127.0.0.1:8888
+[2026-04-23 09:38:59] [INFO  ] Admin panel:                http://127.0.0.1:8080
+[2026-04-23 09:38:59] [INFO  ] Press Ctrl+C to stop.
+[2026-04-23 09:38:59] [INFO  ] =======================================================
+[2026-04-23 09:39:15] [INFO  ] New connection from 127.0.0.1:61385 (active threads: 2)
+[2026-04-23 09:39:15] [INFO  ] REQUEST  127.0.0.1:61385 -> CONNECT kv501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:39:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:61385 to kv501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:39:18] [INFO  ] New connection from 127.0.0.1:59064 (active threads: 3)
+[2026-04-23 09:39:18] [INFO  ] REQUEST  127.0.0.1:59064 -> CONNECT mobile.events.data.microsoft.com:443
+[2026-04-23 09:39:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:59064 to mobile.events.data.microsoft.com:443
+[2026-04-23 09:39:18] [INFO  ] New connection from 127.0.0.1:59066 (active threads: 4)
+[2026-04-23 09:39:18] [INFO  ] REQUEST  127.0.0.1:59066 -> CONNECT browser.events.data.msn.com:443
+[2026-04-23 09:39:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:59066 to browser.events.data.msn.com:443
+[2026-04-23 09:39:23] [INFO  ] CONNECT tunnel closed 127.0.0.1:61385 to kv501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:39:23] [INFO  ] New connection from 127.0.0.1:59068 (active threads: 4)
+[2026-04-23 09:39:23] [INFO  ] REQUEST  127.0.0.1:59068 -> CONNECT geover.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:39:23] [INFO  ] CONNECT tunnel opened 127.0.0.1:59068 to geover.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:39:26] [INFO  ] New connection from 127.0.0.1:57736 (active threads: 5)
+[2026-04-23 09:39:26] [INFO  ] REQUEST  127.0.0.1:57736 -> CONNECT www.google.com:443
+[2026-04-23 09:39:26] [INFO  ] New connection from 127.0.0.1:63507 (active threads: 6)
+[2026-04-23 09:39:26] [INFO  ] REQUEST  127.0.0.1:63507 -> CONNECT claude.ai:443
+[2026-04-23 09:39:26] [INFO  ] CONNECT tunnel opened 127.0.0.1:63507 to claude.ai:443
+[2026-04-23 09:39:26] [INFO  ] CONNECT tunnel opened 127.0.0.1:57736 to www.google.com:443
+[2026-04-23 09:39:28] [INFO  ] New connection from 127.0.0.1:49353 (active threads: 7)
+[2026-04-23 09:39:28] [INFO  ] REQUEST  127.0.0.1:49353 -> CONNECT browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:39:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:49353 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:39:28] [INFO  ] New connection from 127.0.0.1:52117 (active threads: 8)
+[2026-04-23 09:39:28] [INFO  ] REQUEST  127.0.0.1:52117 -> CONNECT www.google.com:443
+[2026-04-23 09:39:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:52117 to www.google.com:443
+[2026-04-23 09:39:28] [INFO  ] New connection from 127.0.0.1:56506 (active threads: 9)
+[2026-04-23 09:39:28] [INFO  ] REQUEST  127.0.0.1:56506 -> CONNECT lh3.google.com:443
+[2026-04-23 09:39:28] [INFO  ] New connection from 127.0.0.1:61945 (active threads: 10)
+[2026-04-23 09:39:28] [INFO  ] REQUEST  127.0.0.1:61945 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:39:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:56506 to lh3.google.com:443
+[2026-04-23 09:39:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:61945 to www.gstatic.com:443
+[2026-04-23 09:39:28] [INFO  ] New connection from 127.0.0.1:50434 (active threads: 11)
+[2026-04-23 09:39:28] [INFO  ] REQUEST  127.0.0.1:50434 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:39:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:50434 to lh3.googleusercontent.com:443
+[2026-04-23 09:39:28] [INFO  ] New connection from 127.0.0.1:55357 (active threads: 12)
+[2026-04-23 09:39:28] [INFO  ] REQUEST  127.0.0.1:55357 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:55357 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:29] [INFO  ] New connection from 127.0.0.1:61789 (active threads: 13)
+[2026-04-23 09:39:29] [INFO  ] REQUEST  127.0.0.1:61789 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:39:29] [INFO  ] New connection from 127.0.0.1:57492 (active threads: 14)
+[2026-04-23 09:39:29] [INFO  ] REQUEST  127.0.0.1:57492 -> CONNECT play.google.com:443
+[2026-04-23 09:39:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:61789 to content-autofill.googleapis.com:443
+[2026-04-23 09:39:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:57492 to play.google.com:443
+[2026-04-23 09:39:31] [INFO  ] CONNECT tunnel closed 127.0.0.1:59068 to geover.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:39:32] [INFO  ] New connection from 127.0.0.1:56446 (active threads: 14)
+[2026-04-23 09:39:32] [INFO  ] REQUEST  127.0.0.1:56446 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:39:32] [INFO  ] New connection from 127.0.0.1:50631 (active threads: 15)
+[2026-04-23 09:39:32] [INFO  ] REQUEST  127.0.0.1:50631 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:39:32] [INFO  ] CONNECT tunnel opened 127.0.0.1:50631 to fonts.googleapis.com:443
+[2026-04-23 09:39:32] [INFO  ] CONNECT tunnel opened 127.0.0.1:56446 to cdn.jsdelivr.net:443
+[2026-04-23 09:39:38] [INFO  ] New connection from 127.0.0.1:60846 (active threads: 16)
+[2026-04-23 09:39:38] [INFO  ] REQUEST  127.0.0.1:60846 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:38] [INFO  ] CONNECT tunnel opened 127.0.0.1:60846 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:44] [INFO  ] New connection from 127.0.0.1:53361 (active threads: 17)
+[2026-04-23 09:39:44] [INFO  ] REQUEST  127.0.0.1:53361 -> CONNECT api.individual.githubcopilot.com:443
+[2026-04-23 09:39:45] [INFO  ] CONNECT tunnel opened 127.0.0.1:53361 to api.individual.githubcopilot.com:443
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:59576 (active threads: 18)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:59576 -> CONNECT mtalk.google.com:5228
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:50493 (active threads: 19)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:50493 -> CONNECT www.google.com:443
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:64751 (active threads: 20)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:64751 -> CONNECT oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:60876 (active threads: 21)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:60876 -> CONNECT android.clients.google.com:443
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:53778 (active threads: 22)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:53778 -> CONNECT update.googleapis.com:443
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:60162 (active threads: 23)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:60162 -> CONNECT accounts.google.com:443
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:50493 to www.google.com:443
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:59576 to mtalk.google.com:5228
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:64751 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:60876 to android.clients.google.com:443
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:53778 to update.googleapis.com:443
+[2026-04-23 09:39:51] [INFO  ] New connection from 127.0.0.1:61082 (active threads: 24)
+[2026-04-23 09:39:51] [INFO  ] REQUEST  127.0.0.1:61082 -> CONNECT www.google.com:443
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:61082 to www.google.com:443
+[2026-04-23 09:39:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:60162 to accounts.google.com:443
+[2026-04-23 09:39:52] [INFO  ] New connection from 127.0.0.1:60209 (active threads: 25)
+[2026-04-23 09:39:52] [INFO  ] New connection from 127.0.0.1:61852 (active threads: 26)
+[2026-04-23 09:39:52] [INFO  ] REQUEST  127.0.0.1:60209 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:52] [INFO  ] REQUEST  127.0.0.1:61852 -> CONNECT lh3.google.com:443
+[2026-04-23 09:39:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:61852 to lh3.google.com:443
+[2026-04-23 09:39:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:60209 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:52] [INFO  ] New connection from 127.0.0.1:53252 (active threads: 27)
+[2026-04-23 09:39:52] [INFO  ] New connection from 127.0.0.1:64720 (active threads: 28)
+[2026-04-23 09:39:52] [INFO  ] REQUEST  127.0.0.1:53252 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:39:52] [INFO  ] REQUEST  127.0.0.1:64720 -> CONNECT securitydomain-pa.googleapis.com:443
+[2026-04-23 09:39:52] [INFO  ] New connection from 127.0.0.1:59085 (active threads: 29)
+[2026-04-23 09:39:52] [INFO  ] REQUEST  127.0.0.1:59085 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:59085 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:39:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:53252 to lh3.googleusercontent.com:443
+[2026-04-23 09:39:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:64720 to securitydomain-pa.googleapis.com:443
+[2026-04-23 09:39:53] [INFO  ] New connection from 127.0.0.1:57288 (active threads: 30)
+[2026-04-23 09:39:53] [INFO  ] REQUEST  127.0.0.1:57288 -> CONNECT play.google.com:443
+[2026-04-23 09:39:53] [INFO  ] CONNECT tunnel opened 127.0.0.1:57288 to play.google.com:443
+[2026-04-23 09:39:53] [INFO  ] New connection from 127.0.0.1:53574 (active threads: 31)
+[2026-04-23 09:39:53] [INFO  ] REQUEST  127.0.0.1:53574 -> CONNECT play.google.com:443
+[2026-04-23 09:39:53] [INFO  ] CONNECT tunnel opened 127.0.0.1:53574 to play.google.com:443
+[2026-04-23 09:39:56] [INFO  ] New connection from 127.0.0.1:52793 (active threads: 32)
+[2026-04-23 09:39:56] [INFO  ] REQUEST  127.0.0.1:52793 -> CONNECT ogs.google.com:443
+[2026-04-23 09:39:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:52793 to ogs.google.com:443
+[2026-04-23 09:39:56] [INFO  ] New connection from 127.0.0.1:56680 (active threads: 33)
+[2026-04-23 09:39:56] [INFO  ] New connection from 127.0.0.1:64433 (active threads: 34)
+[2026-04-23 09:39:56] [INFO  ] REQUEST  127.0.0.1:56680 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:39:56] [INFO  ] REQUEST  127.0.0.1:64433 -> CONNECT ssl.gstatic.com:443
+[2026-04-23 09:39:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:56680 to www.gstatic.com:443
+[2026-04-23 09:39:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:64433 to ssl.gstatic.com:443
+[2026-04-23 09:39:59] [INFO  ] New connection from 127.0.0.1:51591 (active threads: 35)
+[2026-04-23 09:39:59] [INFO  ] REQUEST  127.0.0.1:51591 -> CONNECT optimizationguide-pa.googleapis.com:443
+[2026-04-23 09:39:59] [INFO  ] CONNECT tunnel opened 127.0.0.1:51591 to optimizationguide-pa.googleapis.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:59576 to mtalk.google.com:5228
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:57288 to play.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:53778 to update.googleapis.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:61082 to www.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:50493 to www.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:60876 to android.clients.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:60162 to accounts.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:60209 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:61852 to lh3.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:59085 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:64751 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:53574 to play.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:53252 to lh3.googleusercontent.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:64720 to securitydomain-pa.googleapis.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:52793 to ogs.google.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:64433 to ssl.gstatic.com:443
+[2026-04-23 09:40:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:56680 to www.gstatic.com:443
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:50093 (active threads: 19)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:50093 -> CONNECT mtalk.google.com:5228
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:49938 (active threads: 20)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:49938 -> CONNECT www.google.com:443
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:65157 (active threads: 21)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:65157 -> CONNECT oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:61363 (active threads: 22)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:61363 -> CONNECT android.clients.google.com:443
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:49572 (active threads: 23)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:49572 -> CONNECT accounts.google.com:443
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:50564 (active threads: 24)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:50564 -> CONNECT update.googleapis.com:443
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:49938 to www.google.com:443
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:50093 to mtalk.google.com:5228
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:65157 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:61363 to android.clients.google.com:443
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:49572 to accounts.google.com:443
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:50564 to update.googleapis.com:443
+[2026-04-23 09:40:18] [INFO  ] New connection from 127.0.0.1:60724 (active threads: 25)
+[2026-04-23 09:40:18] [INFO  ] REQUEST  127.0.0.1:60724 -> CONNECT www.google.com:443
+[2026-04-23 09:40:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:60724 to www.google.com:443
+[2026-04-23 09:40:19] [INFO  ] New connection from 127.0.0.1:57741 (active threads: 26)
+[2026-04-23 09:40:19] [INFO  ] REQUEST  127.0.0.1:57741 -> CONNECT lh3.google.com:443
+[2026-04-23 09:40:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:57741 to lh3.google.com:443
+[2026-04-23 09:40:19] [INFO  ] New connection from 127.0.0.1:59922 (active threads: 27)
+[2026-04-23 09:40:19] [INFO  ] REQUEST  127.0.0.1:59922 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:40:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:59922 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:40:19] [INFO  ] New connection from 127.0.0.1:53420 (active threads: 28)
+[2026-04-23 09:40:19] [INFO  ] REQUEST  127.0.0.1:53420 -> CONNECT securitydomain-pa.googleapis.com:443
+[2026-04-23 09:40:19] [INFO  ] New connection from 127.0.0.1:55654 (active threads: 29)
+[2026-04-23 09:40:19] [INFO  ] REQUEST  127.0.0.1:55654 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:40:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:53420 to securitydomain-pa.googleapis.com:443
+[2026-04-23 09:40:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:55654 to lh3.googleusercontent.com:443
+[2026-04-23 09:40:19] [INFO  ] New connection from 127.0.0.1:59497 (active threads: 30)
+[2026-04-23 09:40:19] [INFO  ] REQUEST  127.0.0.1:59497 -> CONNECT play.google.com:443
+[2026-04-23 09:40:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:59497 to play.google.com:443
+[2026-04-23 09:40:19] [INFO  ] New connection from 127.0.0.1:56608 (active threads: 31)
+[2026-04-23 09:40:19] [INFO  ] REQUEST  127.0.0.1:56608 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:40:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:56608 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:40:32] [INFO  ] Cache initialised (TTL=60s, max=100 entries)
+[2026-04-23 09:40:33] [INFO  ] Admin panel started on http://127.0.0.1:8080
+[2026-04-23 09:40:33] [INFO  ] =======================================================
+[2026-04-23 09:40:33] [INFO  ] Proxy server listening on port 8888
+[2026-04-23 09:40:33] [INFO  ] Set your browser proxy to:  127.0.0.1:8888
+[2026-04-23 09:40:33] [INFO  ] Admin panel:                http://127.0.0.1:8080
+[2026-04-23 09:40:33] [INFO  ] Press Ctrl+C to stop.
+[2026-04-23 09:40:33] [INFO  ] =======================================================
+[2026-04-23 09:40:34] [INFO  ] New connection from 127.0.0.1:53262 (active threads: 2)
+[2026-04-23 09:40:34] [INFO  ] REQUEST  127.0.0.1:53262 -> CONNECT oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:53262 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:34] [INFO  ] New connection from 127.0.0.1:50078 (active threads: 3)
+[2026-04-23 09:40:34] [INFO  ] REQUEST  127.0.0.1:50078 -> CONNECT mobile.events.data.microsoft.com:443
+[2026-04-23 09:40:34] [INFO  ] New connection from 127.0.0.1:52952 (active threads: 4)
+[2026-04-23 09:40:34] [INFO  ] REQUEST  127.0.0.1:52952 -> CONNECT play.google.com:443
+[2026-04-23 09:40:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:52952 to play.google.com:443
+[2026-04-23 09:40:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:50078 to mobile.events.data.microsoft.com:443
+[2026-04-23 09:40:34] [INFO  ] New connection from 127.0.0.1:56109 (active threads: 5)
+[2026-04-23 09:40:34] [INFO  ] REQUEST  127.0.0.1:56109 -> CONNECT oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:56109 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:40:34] [INFO  ] New connection from 127.0.0.1:57358 (active threads: 6)
+[2026-04-23 09:40:34] [INFO  ] REQUEST  127.0.0.1:57358 -> CONNECT play.google.com:443
+[2026-04-23 09:40:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:57358 to play.google.com:443
+[2026-04-23 09:40:41] [INFO  ] New connection from 127.0.0.1:61982 (active threads: 7)
+[2026-04-23 09:40:41] [INFO  ] REQUEST  127.0.0.1:61982 -> CONNECT www.google.com:443
+[2026-04-23 09:40:41] [INFO  ] CONNECT tunnel opened 127.0.0.1:61982 to www.google.com:443
+[2026-04-23 09:40:44] [INFO  ] New connection from 127.0.0.1:63972 (active threads: 8)
+[2026-04-23 09:40:44] [INFO  ] REQUEST  127.0.0.1:63972 -> CONNECT android.clients.google.com:443
+[2026-04-23 09:40:44] [INFO  ] CONNECT tunnel opened 127.0.0.1:63972 to android.clients.google.com:443
+[2026-04-23 09:40:45] [INFO  ] New connection from 127.0.0.1:51320 (active threads: 9)
+[2026-04-23 09:40:45] [INFO  ] New connection from 127.0.0.1:60271 (active threads: 10)
+[2026-04-23 09:40:45] [INFO  ] REQUEST  127.0.0.1:51320 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:40:45] [INFO  ] REQUEST  127.0.0.1:60271 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:40:45] [INFO  ] New connection from 127.0.0.1:51762 (active threads: 11)
+[2026-04-23 09:40:45] [INFO  ] REQUEST  127.0.0.1:51762 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:40:45] [INFO  ] CONNECT tunnel opened 127.0.0.1:60271 to cdn.jsdelivr.net:443
+[2026-04-23 09:40:45] [INFO  ] CONNECT tunnel opened 127.0.0.1:51320 to fonts.googleapis.com:443
+[2026-04-23 09:40:45] [INFO  ] CONNECT tunnel opened 127.0.0.1:51762 to fonts.gstatic.com:443
+[2026-04-23 09:40:49] [INFO  ] New connection from 127.0.0.1:56266 (active threads: 12)
+[2026-04-23 09:40:49] [INFO  ] REQUEST  127.0.0.1:56266 -> CONNECT mtalk.google.com:5228
+[2026-04-23 09:40:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:56266 to mtalk.google.com:5228
+[2026-04-23 09:40:51] [INFO  ] CONNECT tunnel closed 127.0.0.1:61982 to www.google.com:443
+[2026-04-23 09:40:53] [INFO  ] New connection from 127.0.0.1:61543 (active threads: 12)
+[2026-04-23 09:40:53] [INFO  ] REQUEST  127.0.0.1:61543 -> CONNECT www.google.com:443
+[2026-04-23 09:40:53] [INFO  ] CONNECT tunnel opened 127.0.0.1:61543 to www.google.com:443
+[2026-04-23 09:40:55] [INFO  ] New connection from 127.0.0.1:62215 (active threads: 13)
+[2026-04-23 09:40:55] [INFO  ] New connection from 127.0.0.1:54814 (active threads: 14)
+[2026-04-23 09:40:55] [INFO  ] REQUEST  127.0.0.1:62215 -> CONNECT www.google.com:443
+[2026-04-23 09:40:55] [INFO  ] REQUEST  127.0.0.1:54814 -> CONNECT claude.ai:443
+[2026-04-23 09:40:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:54814 to claude.ai:443
+[2026-04-23 09:40:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:62215 to www.google.com:443
+[2026-04-23 09:40:55] [INFO  ] New connection from 127.0.0.1:49727 (active threads: 15)
+[2026-04-23 09:40:55] [INFO  ] New connection from 127.0.0.1:54132 (active threads: 16)
+[2026-04-23 09:40:55] [INFO  ] REQUEST  127.0.0.1:49727 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:40:55] [INFO  ] REQUEST  127.0.0.1:54132 -> CONNECT google.com:443
+[2026-04-23 09:40:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:49727 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:40:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:54132 to google.com:443
+[2026-04-23 09:40:58] [INFO  ] New connection from 127.0.0.1:58218 (active threads: 17)
+[2026-04-23 09:40:58] [INFO  ] REQUEST  127.0.0.1:58218 -> GET http://ipv6.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:58] [CACHE ] MISS http://ipv6.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:58] [INFO  ] FORWARD  -> http://ipv6.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:58] [ERROR ] connect to ipv6.msftconnecttest.com:80: gaierror: [Errno 11001] getaddrinfo failed
+[2026-04-23 09:40:58] [INFO  ] New connection from 127.0.0.1:58221 (active threads: 17)
+[2026-04-23 09:40:58] [INFO  ] REQUEST  127.0.0.1:58221 -> GET http://ipv6.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:58] [CACHE ] MISS http://ipv6.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:58] [INFO  ] FORWARD  -> http://ipv6.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:58] [ERROR ] connect to ipv6.msftconnecttest.com:80: gaierror: [Errno 11001] getaddrinfo failed
+[2026-04-23 09:40:59] [INFO  ] New connection from 127.0.0.1:58223 (active threads: 17)
+[2026-04-23 09:40:59] [INFO  ] REQUEST  127.0.0.1:58223 -> GET http://www.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:59] [CACHE ] MISS http://www.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:59] [INFO  ] FORWARD  -> http://www.msftconnecttest.com/connecttest.txt
+[2026-04-23 09:40:59] [INFO  ] RESPONSE <- 127.0.0.1:58223 status=HTTP/1.1 200 OK
+[2026-04-23 09:40:59] [INFO  ] SENT     -> 127.0.0.1:58223
+[2026-04-23 09:41:03] [INFO  ] CONNECT tunnel closed 127.0.0.1:61543 to www.google.com:443
+[2026-04-23 09:41:03] [INFO  ] New connection from 127.0.0.1:58225 (active threads: 16)
+[2026-04-23 09:41:03] [INFO  ] REQUEST  127.0.0.1:58225 -> CONNECT substrate.office.com:443
+[2026-04-23 09:41:03] [INFO  ] CONNECT tunnel opened 127.0.0.1:58225 to substrate.office.com:443
+[2026-04-23 09:41:04] [INFO  ] New connection from 127.0.0.1:58227 (active threads: 17)
+[2026-04-23 09:41:04] [INFO  ] REQUEST  127.0.0.1:58227 -> CONNECT officeclient.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:58227 to officeclient.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] New connection from 127.0.0.1:58229 (active threads: 18)
+[2026-04-23 09:41:04] [INFO  ] REQUEST  127.0.0.1:58229 -> CONNECT graph.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] New connection from 127.0.0.1:58232 (active threads: 19)
+[2026-04-23 09:41:04] [INFO  ] New connection from 127.0.0.1:58231 (active threads: 20)
+[2026-04-23 09:41:04] [INFO  ] REQUEST  127.0.0.1:58231 -> CONNECT graph.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] REQUEST  127.0.0.1:58232 -> CONNECT graph.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:58229 to graph.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:58232 to graph.microsoft.com:443
+[2026-04-23 09:41:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:58231 to graph.microsoft.com:443
+[2026-04-23 09:41:05] [INFO  ] CONNECT tunnel closed 127.0.0.1:62215 to www.google.com:443
+[2026-04-23 09:41:05] [INFO  ] New connection from 127.0.0.1:58236 (active threads: 20)
+[2026-04-23 09:41:05] [INFO  ] REQUEST  127.0.0.1:58236 -> CONNECT self.events.data.microsoft.com:443
+[2026-04-23 09:41:05] [INFO  ] New connection from 127.0.0.1:58238 (active threads: 21)
+[2026-04-23 09:41:05] [INFO  ] REQUEST  127.0.0.1:58238 -> CONNECT login.live.com:443
+[2026-04-23 09:41:05] [INFO  ] CONNECT tunnel opened 127.0.0.1:58238 to login.live.com:443
+[2026-04-23 09:41:05] [INFO  ] CONNECT tunnel opened 127.0.0.1:58236 to self.events.data.microsoft.com:443
+[2026-04-23 09:41:13] [INFO  ] CONNECT tunnel closed 127.0.0.1:58236 to self.events.data.microsoft.com:443
+[2026-04-23 09:41:14] [INFO  ] New connection from 127.0.0.1:58037 (active threads: 21)
+[2026-04-23 09:41:14] [INFO  ] REQUEST  127.0.0.1:58037 -> CONNECT www.google.com:443
+[2026-04-23 09:41:14] [INFO  ] New connection from 127.0.0.1:51920 (active threads: 22)
+[2026-04-23 09:41:14] [INFO  ] REQUEST  127.0.0.1:51920 -> CONNECT browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:41:14] [INFO  ] CONNECT tunnel opened 127.0.0.1:58037 to www.google.com:443
+[2026-04-23 09:41:14] [INFO  ] CONNECT tunnel opened 127.0.0.1:51920 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:41:14] [INFO  ] New connection from 127.0.0.1:53871 (active threads: 23)
+[2026-04-23 09:41:14] [INFO  ] REQUEST  127.0.0.1:53871 -> CONNECT config.edge.skype.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:56903 (active threads: 24)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:56903 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:52906 (active threads: 25)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:52906 -> CONNECT arc.msn.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:53871 to config.edge.skype.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:56903 to edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:56903 to edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:61744 -> CONNECT config.edge.skype.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:53871 to config.edge.skype.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:61744 (active threads: 26)
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:49935 (active threads: 25)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:49935 -> CONNECT arc.msn.com:443
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:49456 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:49456 (active threads: 26)
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:52906 to arc.msn.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:58776 (active threads: 27)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:58776 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:52906 to arc.msn.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:61744 to config.edge.skype.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:49456 to edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:49935 to arc.msn.com:443
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:62805 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:62805 (active threads: 28)
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:58457 (active threads: 28)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:58457 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:59922 (active threads: 29)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:59922 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:58776 to edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:62805 to www.bing.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:59922 to fonts.googleapis.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:56237 (active threads: 30)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:56237 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:50563 (active threads: 31)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:50563 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:58457 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:56237 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:50563 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:56237 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:61744 to config.edge.skype.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:50563 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:49456 to edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:49935 to arc.msn.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:59922 to fonts.googleapis.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:58776 to edge.microsoft.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:58457 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:62805 to www.bing.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:53054 (active threads: 23)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:53054 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:63831 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:63831 (active threads: 24)
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:63020 (active threads: 25)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:63020 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:41:15] [INFO  ] New connection from 127.0.0.1:64532 (active threads: 26)
+[2026-04-23 09:41:15] [INFO  ] REQUEST  127.0.0.1:64532 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:63831 to fonts.gstatic.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:63020 to fonts.gstatic.com:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:53054 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:64532 to fonts.gstatic.com:443
+[2026-04-23 09:41:16] [INFO  ] CONNECT tunnel closed 127.0.0.1:63020 to fonts.gstatic.com:443
+[2026-04-23 09:41:16] [INFO  ] CONNECT tunnel closed 127.0.0.1:64532 to fonts.gstatic.com:443
+[2026-04-23 09:41:16] [INFO  ] New connection from 127.0.0.1:50932 (active threads: 25)
+[2026-04-23 09:41:16] [INFO  ] REQUEST  127.0.0.1:50932 -> CONNECT config.edge.skype.com:443
+[2026-04-23 09:41:16] [INFO  ] CONNECT tunnel opened 127.0.0.1:50932 to config.edge.skype.com:443
+[2026-04-23 09:41:17] [INFO  ] CONNECT tunnel closed 127.0.0.1:50932 to config.edge.skype.com:443
+[2026-04-23 09:41:17] [INFO  ] CONNECT tunnel closed 127.0.0.1:63831 to fonts.gstatic.com:443
+[2026-04-23 09:41:17] [INFO  ] CONNECT tunnel closed 127.0.0.1:53054 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:17] [INFO  ] New connection from 127.0.0.1:59578 (active threads: 23)
+[2026-04-23 09:41:17] [INFO  ] REQUEST  127.0.0.1:59578 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:59578 to www.bing.com:443
+[2026-04-23 09:41:17] [INFO  ] New connection from 127.0.0.1:60952 (active threads: 24)
+[2026-04-23 09:41:17] [INFO  ] REQUEST  127.0.0.1:60952 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:17] [INFO  ] New connection from 127.0.0.1:63164 (active threads: 25)
+[2026-04-23 09:41:17] [INFO  ] REQUEST  127.0.0.1:63164 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:60952 to edge.microsoft.com:443
+[2026-04-23 09:41:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:63164 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:63164 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] New connection from 127.0.0.1:62303 (active threads: 26)
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:60952 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:59578 to www.bing.com:443
+[2026-04-23 09:41:18] [INFO  ] REQUEST  127.0.0.1:62303 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] New connection from 127.0.0.1:56284 (active threads: 26)
+[2026-04-23 09:41:18] [INFO  ] REQUEST  127.0.0.1:56284 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:62303 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:56284 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:56284 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:62303 to edge.microsoft.com:443
+[2026-04-23 09:41:18] [INFO  ] New connection from 127.0.0.1:62327 (active threads: 23)
+[2026-04-23 09:41:18] [INFO  ] REQUEST  127.0.0.1:62327 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:62327 to www.bing.com:443
+[2026-04-23 09:41:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:62327 to www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:50797 (active threads: 23)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:50797 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:64519 (active threads: 24)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:64519 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:54867 (active threads: 25)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:54867 -> CONNECT arc.msn.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:49775 (active threads: 26)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:49775 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:64519 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:50797 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:60035 (active threads: 27)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:60035 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:49775 to www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel closed 127.0.0.1:64519 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel closed 127.0.0.1:50797 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel closed 127.0.0.1:49775 to www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:64734 (active threads: 28)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:64734 -> CONNECT arc.msn.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:54867 to arc.msn.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:60035 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:51467 (active threads: 26)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:51467 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel closed 127.0.0.1:54867 to arc.msn.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel closed 127.0.0.1:60035 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:57801 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:57801 (active threads: 27)
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:53486 (active threads: 26)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:53486 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:60320 (active threads: 27)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:60320 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:64734 to arc.msn.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:51467 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] New connection from 127.0.0.1:65484 (active threads: 28)
+[2026-04-23 09:41:19] [INFO  ] REQUEST  127.0.0.1:65484 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:53486 to www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:57801 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:60320 to edge.microsoft.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:65484 to www.bing.com:443
+[2026-04-23 09:41:19] [INFO  ] CONNECT tunnel closed 127.0.0.1:65484 to www.bing.com:443
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel closed 127.0.0.1:51467 to edge.microsoft.com:443
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel closed 127.0.0.1:53486 to www.bing.com:443
+[2026-04-23 09:41:20] [INFO  ] New connection from 127.0.0.1:62277 (active threads: 28)
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel closed 127.0.0.1:57801 to edge.microsoft.com:443
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel closed 127.0.0.1:64734 to arc.msn.com:443
+[2026-04-23 09:41:20] [INFO  ] REQUEST  127.0.0.1:62277 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel closed 127.0.0.1:60320 to edge.microsoft.com:443
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel opened 127.0.0.1:62277 to edge.microsoft.com:443
+[2026-04-23 09:41:20] [INFO  ] New connection from 127.0.0.1:54999 (active threads: 24)
+[2026-04-23 09:41:20] [INFO  ] REQUEST  127.0.0.1:54999 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:20] [INFO  ] CONNECT tunnel opened 127.0.0.1:54999 to www.bing.com:443
+[2026-04-23 09:41:24] [INFO  ] CONNECT tunnel closed 127.0.0.1:58037 to www.google.com:443
+[2026-04-23 09:41:27] [INFO  ] New connection from 127.0.0.1:55005 (active threads: 24)
+[2026-04-23 09:41:27] [INFO  ] REQUEST  127.0.0.1:55005 -> CONNECT substrate.office.com:443
+[2026-04-23 09:41:27] [INFO  ] New connection from 127.0.0.1:55004 (active threads: 25)
+[2026-04-23 09:41:27] [INFO  ] REQUEST  127.0.0.1:55004 -> CONNECT substrate.office.com:443
+[2026-04-23 09:41:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:55004 to substrate.office.com:443
+[2026-04-23 09:41:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:55005 to substrate.office.com:443
+[2026-04-23 09:41:30] [INFO  ] New connection from 127.0.0.1:64705 (active threads: 26)
+[2026-04-23 09:41:31] [INFO  ] REQUEST  127.0.0.1:64705 -> CONNECT www.google.com:443
+[2026-04-23 09:41:31] [INFO  ] CONNECT tunnel opened 127.0.0.1:64705 to www.google.com:443
+[2026-04-23 09:41:32] [INFO  ] New connection from 127.0.0.1:50854 (active threads: 27)
+[2026-04-23 09:41:32] [INFO  ] REQUEST  127.0.0.1:50854 -> CONNECT proxy.individual.githubcopilot.com:443
+[2026-04-23 09:41:32] [INFO  ] CONNECT tunnel opened 127.0.0.1:50854 to proxy.individual.githubcopilot.com:443
+[2026-04-23 09:41:34] [INFO  ] New connection from 127.0.0.1:60792 (active threads: 28)
+[2026-04-23 09:41:34] [INFO  ] New connection from 127.0.0.1:59942 (active threads: 29)
+[2026-04-23 09:41:34] [INFO  ] REQUEST  127.0.0.1:60792 -> CONNECT accounts.google.com:443
+[2026-04-23 09:41:34] [INFO  ] REQUEST  127.0.0.1:59942 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:41:34] [INFO  ] New connection from 127.0.0.1:52640 (active threads: 30)
+[2026-04-23 09:41:34] [INFO  ] REQUEST  127.0.0.1:52640 -> CONNECT google.com:443
+[2026-04-23 09:41:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:52640 to google.com:443
+[2026-04-23 09:41:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:59942 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:41:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:60792 to accounts.google.com:443
+[2026-04-23 09:41:36] [INFO  ] CONNECT tunnel closed 127.0.0.1:56109 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:41:36] [INFO  ] New connection from 127.0.0.1:63060 (active threads: 31)
+[2026-04-23 09:41:36] [INFO  ] REQUEST  127.0.0.1:63060 -> CONNECT www.google.com:443
+[2026-04-23 09:41:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:63060 to www.google.com:443
+[2026-04-23 09:41:38] [INFO  ] New connection from 127.0.0.1:54027 (active threads: 31)
+[2026-04-23 09:41:38] [INFO  ] REQUEST  127.0.0.1:54027 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:41:38] [INFO  ] CONNECT tunnel opened 127.0.0.1:54027 to fonts.gstatic.com:443
+[2026-04-23 09:41:41] [INFO  ] CONNECT tunnel closed 127.0.0.1:64705 to www.google.com:443
+[2026-04-23 09:41:43] [INFO  ] New connection from 127.0.0.1:53046 (active threads: 31)
+[2026-04-23 09:41:43] [INFO  ] REQUEST  127.0.0.1:53046 -> CONNECT javadl-esd-secure.oracle.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel opened 127.0.0.1:53046 to javadl-esd-secure.oracle.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:56266 to mtalk.google.com:5228
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:51320 to fonts.googleapis.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:53262 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:63972 to android.clients.google.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:52952 to play.google.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:54027 to fonts.gstatic.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:60792 to accounts.google.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:59942 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:51762 to fonts.gstatic.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:60271 to cdn.jsdelivr.net:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:52640 to google.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:57358 to play.google.com:443
+[2026-04-23 09:41:43] [INFO  ] CONNECT tunnel closed 127.0.0.1:63060 to www.google.com:443
+[2026-04-23 09:41:44] [INFO  ] New connection from 127.0.0.1:53048 (active threads: 19)
+[2026-04-23 09:41:44] [INFO  ] REQUEST  127.0.0.1:53048 -> CONNECT javadl-esd-secure.oracle.com:443
+[2026-04-23 09:41:44] [INFO  ] CONNECT tunnel opened 127.0.0.1:53048 to javadl-esd-secure.oracle.com:443
+[2026-04-23 09:41:45] [INFO  ] New connection from 127.0.0.1:53050 (active threads: 20)
+[2026-04-23 09:41:45] [INFO  ] REQUEST  127.0.0.1:53050 -> CONNECT javadl-esd-secure.oracle.com:443
+[2026-04-23 09:41:45] [INFO  ] CONNECT tunnel opened 127.0.0.1:53050 to javadl-esd-secure.oracle.com:443
+[2026-04-23 09:41:45] [INFO  ] New connection from 127.0.0.1:53052 (active threads: 21)
+[2026-04-23 09:41:45] [INFO  ] REQUEST  127.0.0.1:53052 -> POST http://ocsp.digicert.com
+[2026-04-23 09:41:45] [INFO  ] FORWARD  -> http://ocsp.digicert.com
+[2026-04-23 09:41:54] [INFO  ] Cache initialised (TTL=60s, max=100 entries)
+[2026-04-23 09:41:55] [INFO  ] Admin panel started on http://127.0.0.1:8080
+[2026-04-23 09:41:55] [INFO  ] =======================================================
+[2026-04-23 09:41:55] [INFO  ] Proxy server listening on port 8888
+[2026-04-23 09:41:55] [INFO  ] Set your browser proxy to:  127.0.0.1:8888
+[2026-04-23 09:41:55] [INFO  ] Admin panel:                http://127.0.0.1:8080
+[2026-04-23 09:41:55] [INFO  ] Press Ctrl+C to stop.
+[2026-04-23 09:41:55] [INFO  ] =======================================================
+[2026-04-23 09:41:55] [INFO  ] New connection from 127.0.0.1:57733 (active threads: 2)
+[2026-04-23 09:41:55] [INFO  ] REQUEST  127.0.0.1:57733 -> CONNECT ntp.msn.com:443
+[2026-04-23 09:41:55] [INFO  ] New connection from 127.0.0.1:59406 (active threads: 3)
+[2026-04-23 09:41:55] [INFO  ] REQUEST  127.0.0.1:59406 -> CONNECT mobile.events.data.microsoft.com:443
+[2026-04-23 09:41:55] [INFO  ] New connection from 127.0.0.1:52388 (active threads: 4)
+[2026-04-23 09:41:55] [INFO  ] REQUEST  127.0.0.1:52388 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:57733 to ntp.msn.com:443
+[2026-04-23 09:41:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:52388 to www.bing.com:443
+[2026-04-23 09:41:55] [INFO  ] CONNECT tunnel opened 127.0.0.1:59406 to mobile.events.data.microsoft.com:443
+[2026-04-23 09:41:55] [INFO  ] New connection from 127.0.0.1:51989 (active threads: 5)
+[2026-04-23 09:41:55] [INFO  ] REQUEST  127.0.0.1:51989 -> CONNECT login.microsoftonline.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:51989 to login.microsoftonline.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:63853 (active threads: 6)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:63853 -> CONNECT assets.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:60293 (active threads: 7)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:60293 -> CONNECT www.bing.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:63104 (active threads: 8)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:63104 -> CONNECT c.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:51441 (active threads: 9)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:51441 -> CONNECT c.bing.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:55182 (active threads: 10)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:55182 -> CONNECT assets.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:50605 (active threads: 11)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:50605 -> CONNECT api.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:54716 (active threads: 12)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:54716 -> CONNECT sb.scorecardresearch.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:60293 to www.bing.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:55182 to assets.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:63853 to assets.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:63104 to c.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:50605 to api.msn.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:54716 to sb.scorecardresearch.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:51441 to c.bing.com:443
+[2026-04-23 09:41:56] [INFO  ] New connection from 127.0.0.1:54724 (active threads: 13)
+[2026-04-23 09:41:56] [INFO  ] REQUEST  127.0.0.1:54724 -> CONNECT odc.officeapps.live.com:443
+[2026-04-23 09:41:56] [INFO  ] CONNECT tunnel opened 127.0.0.1:54724 to odc.officeapps.live.com:443
+[2026-04-23 09:41:57] [INFO  ] New connection from 127.0.0.1:57173 (active threads: 14)
+[2026-04-23 09:41:57] [INFO  ] REQUEST  127.0.0.1:57173 -> CONNECT go.microsoft.com:443
+[2026-04-23 09:41:57] [INFO  ] CONNECT tunnel opened 127.0.0.1:57173 to go.microsoft.com:443
+[2026-04-23 09:41:57] [INFO  ] CONNECT tunnel closed 127.0.0.1:51989 to login.microsoftonline.com:443
+[2026-04-23 09:41:57] [INFO  ] New connection from 127.0.0.1:62755 (active threads: 14)
+[2026-04-23 09:41:57] [INFO  ] REQUEST  127.0.0.1:62755 -> CONNECT mamservice.manage.microsoft.com:443
+[2026-04-23 09:41:57] [INFO  ] CONNECT tunnel opened 127.0.0.1:62755 to mamservice.manage.microsoft.com:443
+[2026-04-23 09:41:57] [INFO  ] New connection from 127.0.0.1:58400 (active threads: 15)
+[2026-04-23 09:41:57] [INFO  ] REQUEST  127.0.0.1:58400 -> CONNECT ent-nfc-api.msn.com:443
+[2026-04-23 09:41:57] [INFO  ] New connection from 127.0.0.1:61606 (active threads: 16)
+[2026-04-23 09:41:57] [INFO  ] REQUEST  127.0.0.1:61606 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:41:57] [INFO  ] CONNECT tunnel opened 127.0.0.1:61606 to edge.microsoft.com:443
+[2026-04-23 09:41:58] [INFO  ] CONNECT tunnel opened 127.0.0.1:58400 to ent-nfc-api.msn.com:443
+[2026-04-23 09:41:58] [INFO  ] New connection from 127.0.0.1:55561 (active threads: 17)
+[2026-04-23 09:41:58] [INFO  ] REQUEST  127.0.0.1:55561 -> CONNECT srtb.msn.com:443
+[2026-04-23 09:41:58] [INFO  ] New connection from 127.0.0.1:55312 (active threads: 18)
+[2026-04-23 09:41:58] [INFO  ] REQUEST  127.0.0.1:55312 -> CONNECT img-s-msn-com.akamaized.net:443
+[2026-04-23 09:41:58] [INFO  ] CONNECT tunnel opened 127.0.0.1:55561 to srtb.msn.com:443
+[2026-04-23 09:41:58] [INFO  ] CONNECT tunnel opened 127.0.0.1:55312 to img-s-msn-com.akamaized.net:443
+[2026-04-23 09:41:58] [INFO  ] New connection from 127.0.0.1:60992 (active threads: 19)
+[2026-04-23 09:41:58] [INFO  ] REQUEST  127.0.0.1:60992 -> CONNECT img-s-msn-com.akamaized.net:443
+[2026-04-23 09:41:58] [INFO  ] CONNECT tunnel opened 127.0.0.1:60992 to img-s-msn-com.akamaized.net:443
+[2026-04-23 09:41:58] [INFO  ] CONNECT tunnel closed 127.0.0.1:60992 to img-s-msn-com.akamaized.net:443
+[2026-04-23 09:42:01] [INFO  ] CONNECT tunnel closed 127.0.0.1:63104 to c.msn.com:443
+[2026-04-23 09:42:02] [INFO  ] New connection from 127.0.0.1:64739 (active threads: 18)
+[2026-04-23 09:42:02] [INFO  ] REQUEST  127.0.0.1:64739 -> CONNECT th.bing.com:443
+[2026-04-23 09:42:02] [INFO  ] CONNECT tunnel opened 127.0.0.1:64739 to th.bing.com:443
+[2026-04-23 09:42:04] [INFO  ] New connection from 127.0.0.1:62737 (active threads: 19)
+[2026-04-23 09:42:04] [INFO  ] REQUEST  127.0.0.1:62737 -> CONNECT www.google.com:443
+[2026-04-23 09:42:04] [INFO  ] New connection from 127.0.0.1:49816 (active threads: 20)
+[2026-04-23 09:42:04] [INFO  ] REQUEST  127.0.0.1:49816 -> CONNECT claude.ai:443
+[2026-04-23 09:42:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:49816 to claude.ai:443
+[2026-04-23 09:42:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:62737 to www.google.com:443
+[2026-04-23 09:42:05] [INFO  ] New connection from 127.0.0.1:63503 (active threads: 21)
+[2026-04-23 09:42:05] [INFO  ] New connection from 127.0.0.1:51221 (active threads: 22)
+[2026-04-23 09:42:05] [INFO  ] REQUEST  127.0.0.1:63503 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:42:05] [INFO  ] REQUEST  127.0.0.1:51221 -> CONNECT google.com:443
+[2026-04-23 09:42:05] [INFO  ] CONNECT tunnel opened 127.0.0.1:51221 to google.com:443
+[2026-04-23 09:42:05] [INFO  ] CONNECT tunnel opened 127.0.0.1:63503 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:42:05] [INFO  ] CONNECT tunnel closed 127.0.0.1:52388 to www.bing.com:443
+[2026-04-23 09:42:06] [INFO  ] New connection from 127.0.0.1:50514 (active threads: 22)
+[2026-04-23 09:42:06] [INFO  ] REQUEST  127.0.0.1:50514 -> CONNECT browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:42:06] [INFO  ] CONNECT tunnel opened 127.0.0.1:50514 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:42:06] [INFO  ] CONNECT tunnel closed 127.0.0.1:60293 to www.bing.com:443
+[2026-04-23 09:42:06] [INFO  ] New connection from 127.0.0.1:65098 (active threads: 22)
+[2026-04-23 09:42:06] [INFO  ] REQUEST  127.0.0.1:65098 -> CONNECT www.google.com:443
+[2026-04-23 09:42:06] [INFO  ] CONNECT tunnel opened 127.0.0.1:65098 to www.google.com:443
+[2026-04-23 09:42:06] [INFO  ] New connection from 127.0.0.1:49681 (active threads: 23)
+[2026-04-23 09:42:06] [INFO  ] REQUEST  127.0.0.1:49681 -> CONNECT lh3.google.com:443
+[2026-04-23 09:42:06] [INFO  ] New connection from 127.0.0.1:49519 (active threads: 24)
+[2026-04-23 09:42:06] [INFO  ] REQUEST  127.0.0.1:49519 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:42:06] [INFO  ] CONNECT tunnel opened 127.0.0.1:49681 to lh3.google.com:443
+[2026-04-23 09:42:06] [INFO  ] CONNECT tunnel opened 127.0.0.1:49519 to fonts.googleapis.com:443
+[2026-04-23 09:42:06] [INFO  ] New connection from 127.0.0.1:59783 (active threads: 25)
+[2026-04-23 09:42:06] [INFO  ] REQUEST  127.0.0.1:59783 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:42:06] [INFO  ] CONNECT tunnel opened 127.0.0.1:59783 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:42:07] [INFO  ] New connection from 127.0.0.1:60822 (active threads: 26)
+[2026-04-23 09:42:07] [INFO  ] REQUEST  127.0.0.1:60822 -> CONNECT play.google.com:443
+[2026-04-23 09:42:07] [INFO  ] New connection from 127.0.0.1:51145 (active threads: 27)
+[2026-04-23 09:42:07] [INFO  ] REQUEST  127.0.0.1:51145 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:42:07] [INFO  ] New connection from 127.0.0.1:58306 (active threads: 28)
+[2026-04-23 09:42:07] [INFO  ] REQUEST  127.0.0.1:58306 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:42:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:60822 to play.google.com:443
+[2026-04-23 09:42:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:51145 to fonts.gstatic.com:443
+[2026-04-23 09:42:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:58306 to content-autofill.googleapis.com:443
+[2026-04-23 09:42:07] [INFO  ] New connection from 127.0.0.1:59645 (active threads: 29)
+[2026-04-23 09:42:07] [INFO  ] New connection from 127.0.0.1:58615 (active threads: 29)
+[2026-04-23 09:42:19] [INFO  ] New connection from 127.0.0.1:55517 (active threads: 29)
+[2026-04-23 09:42:19] [INFO  ] REQUEST  127.0.0.1:55517 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:42:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:55517 to edge.microsoft.com:443
+[2026-04-23 09:42:22] [INFO  ] New connection from 127.0.0.1:53981 (active threads: 30)
+[2026-04-23 09:42:22] [INFO  ] REQUEST  127.0.0.1:53981 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:42:22] [INFO  ] CONNECT tunnel opened 127.0.0.1:53981 to lh3.googleusercontent.com:443
+[2026-04-23 09:42:22] [INFO  ] New connection from 127.0.0.1:60069 (active threads: 31)
+[2026-04-23 09:42:22] [INFO  ] REQUEST  127.0.0.1:60069 -> CONNECT google-ohttp-relay-safebrowsing.fastly-edge.com:443
+[2026-04-23 09:42:22] [INFO  ] New connection from 127.0.0.1:49312 (active threads: 32)
+[2026-04-23 09:42:22] [INFO  ] REQUEST  127.0.0.1:49312 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:42:22] [INFO  ] New connection from 127.0.0.1:58679 (active threads: 33)
+[2026-04-23 09:42:22] [INFO  ] REQUEST  127.0.0.1:58679 -> CONNECT encrypted-tbn0.gstatic.com:443
+[2026-04-23 09:42:22] [INFO  ] CONNECT tunnel opened 127.0.0.1:60069 to google-ohttp-relay-safebrowsing.fastly-edge.com:443
+[2026-04-23 09:42:22] [INFO  ] CONNECT tunnel opened 127.0.0.1:58679 to encrypted-tbn0.gstatic.com:443
+[2026-04-23 09:42:22] [INFO  ] CONNECT tunnel opened 127.0.0.1:49312 to www.haigazian.edu.lb:443
+[2026-04-23 09:42:23] [INFO  ] New connection from 127.0.0.1:51191 (active threads: 34)
+[2026-04-23 09:42:23] [INFO  ] REQUEST  127.0.0.1:51191 -> CONNECT play.google.com:443
+[2026-04-23 09:42:23] [INFO  ] CONNECT tunnel opened 127.0.0.1:51191 to play.google.com:443
+[2026-04-23 09:42:24] [INFO  ] New connection from 127.0.0.1:53225 (active threads: 35)
+[2026-04-23 09:42:24] [INFO  ] REQUEST  127.0.0.1:53225 -> CONNECT www.googletagmanager.com:443
+[2026-04-23 09:42:24] [INFO  ] CONNECT tunnel opened 127.0.0.1:53225 to www.googletagmanager.com:443
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:53227 (active threads: 36)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:53227 -> HEAD http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:25] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:25] [INFO  ] RESPONSE <- 127.0.0.1:53227 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:25] [INFO  ] SENT     -> 127.0.0.1:53227
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:49852 (active threads: 36)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:49852 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:25] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:25] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:58302 (active threads: 37)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:58302 -> CONNECT main.vscode-cdn.net:443
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:52878 (active threads: 38)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:52878 -> CONNECT www.google-analytics.com:443
+[2026-04-23 09:42:25] [INFO  ] RESPONSE <- 127.0.0.1:49852 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:42:25] [INFO  ] SENT     -> 127.0.0.1:49852
+[2026-04-23 09:42:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:52878 to www.google-analytics.com:443
+[2026-04-23 09:42:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:58302 to main.vscode-cdn.net:443
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:55344 (active threads: 38)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:55344 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:62325 (active threads: 39)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:62325 -> CONNECT www.google.com:443
+[2026-04-23 09:42:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:55344 to fonts.gstatic.com:443
+[2026-04-23 09:42:25] [INFO  ] New connection from 127.0.0.1:51359 (active threads: 40)
+[2026-04-23 09:42:25] [INFO  ] REQUEST  127.0.0.1:51359 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:42:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:62325 to www.google.com:443
+[2026-04-23 09:42:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:51359 to fonts.googleapis.com:443
+[2026-04-23 09:42:27] [INFO  ] New connection from 127.0.0.1:63118 (active threads: 41)
+[2026-04-23 09:42:27] [INFO  ] REQUEST  127.0.0.1:63118 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:42:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:63118 to content-autofill.googleapis.com:443
+[2026-04-23 09:42:28] [INFO  ] New connection from 127.0.0.1:49700 (active threads: 42)
+[2026-04-23 09:42:28] [INFO  ] REQUEST  127.0.0.1:49700 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:28] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:28] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:42:29] [INFO  ] New connection from 127.0.0.1:56365 (active threads: 43)
+[2026-04-23 09:42:29] [INFO  ] REQUEST  127.0.0.1:56365 -> CONNECT www.google.com:443
+[2026-04-23 09:42:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:56365 to www.google.com:443
+[2026-04-23 09:42:31] [INFO  ] New connection from 127.0.0.1:64311 (active threads: 44)
+[2026-04-23 09:42:31] [INFO  ] REQUEST  127.0.0.1:64311 -> CONNECT www.google.com:443
+[2026-04-23 09:42:31] [INFO  ] CONNECT tunnel opened 127.0.0.1:64311 to www.google.com:443
+[2026-04-23 09:42:38] [INFO  ] RESPONSE <- 127.0.0.1:49700 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:42:38] [INFO  ] SENT     -> 127.0.0.1:49700
+[2026-04-23 09:42:40] [INFO  ] New connection from 127.0.0.1:51930 (active threads: 44)
+[2026-04-23 09:42:40] [INFO  ] REQUEST  127.0.0.1:51930 -> CONNECT browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:42:40] [INFO  ] CONNECT tunnel opened 127.0.0.1:51930 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:42:46] [INFO  ] New connection from 127.0.0.1:52046 (active threads: 45)
+[2026-04-23 09:42:46] [INFO  ] REQUEST  127.0.0.1:52046 -> CONNECT djemaran.edu.lb:443
+[2026-04-23 09:42:46] [INFO  ] CONNECT tunnel opened 127.0.0.1:52046 to djemaran.edu.lb:443
+[2026-04-23 09:42:47] [INFO  ] New connection from 127.0.0.1:56742 (active threads: 46)
+[2026-04-23 09:42:47] [INFO  ] REQUEST  127.0.0.1:56742 -> CONNECT www.djemaran.edu.lb:443
+[2026-04-23 09:42:47] [INFO  ] CONNECT tunnel opened 127.0.0.1:56742 to www.djemaran.edu.lb:443
+[2026-04-23 09:42:48] [INFO  ] New connection from 127.0.0.1:60149 (active threads: 47)
+[2026-04-23 09:42:48] [INFO  ] REQUEST  127.0.0.1:60149 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:42:48] [INFO  ] CONNECT tunnel opened 127.0.0.1:60149 to fonts.googleapis.com:443
+[2026-04-23 09:42:49] [INFO  ] New connection from 127.0.0.1:52366 (active threads: 48)
+[2026-04-23 09:42:49] [INFO  ] REQUEST  127.0.0.1:52366 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:42:49] [INFO  ] New connection from 127.0.0.1:54805 (active threads: 49)
+[2026-04-23 09:42:49] [INFO  ] REQUEST  127.0.0.1:54805 -> CONNECT static.cloudflareinsights.com:443
+[2026-04-23 09:42:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:54805 to static.cloudflareinsights.com:443
+[2026-04-23 09:42:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:52366 to fonts.gstatic.com:443
+[2026-04-23 09:42:49] [INFO  ] New connection from 127.0.0.1:59432 (active threads: 50)
+[2026-04-23 09:42:49] [INFO  ] REQUEST  127.0.0.1:59432 -> CONNECT www.youtube.com:443
+[2026-04-23 09:42:49] [INFO  ] New connection from 127.0.0.1:50234 (active threads: 51)
+[2026-04-23 09:42:49] [INFO  ] REQUEST  127.0.0.1:50234 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:42:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:59432 to www.youtube.com:443
+[2026-04-23 09:42:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:50234 to content-autofill.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:55344 to fonts.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] New connection from 127.0.0.1:56231 (active threads: 52)
+[2026-04-23 09:42:50] [INFO  ] REQUEST  127.0.0.1:56231 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel opened 127.0.0.1:56231 to fonts.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:49681 to lh3.google.com:443
+[2026-04-23 09:42:50] [INFO  ] New connection from 127.0.0.1:51543 (active threads: 52)
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:62737 to www.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:49519 to fonts.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:60149 to fonts.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:56231 to fonts.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:53981 to lh3.googleusercontent.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:59432 to www.youtube.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:52878 to www.google-analytics.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:56742 to www.djemaran.edu.lb:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:54805 to static.cloudflareinsights.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:50234 to content-autofill.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:52366 to fonts.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:56365 to www.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:62325 to www.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:51930 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:64311 to www.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:63118 to content-autofill.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:52046 to djemaran.edu.lb:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:58679 to encrypted-tbn0.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:51221 to google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:49816 to claude.ai:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:63503 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:50514 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:53225 to www.googletagmanager.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:65098 to www.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:51191 to play.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:51145 to fonts.gstatic.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:51359 to fonts.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:58306 to content-autofill.googleapis.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:60822 to play.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:59783 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:49312 to www.haigazian.edu.lb:443
+[2026-04-23 09:42:50] [INFO  ] REQUEST  127.0.0.1:51543 -> CONNECT googleads.g.doubleclick.net:443
+[2026-04-23 09:42:50] [INFO  ] New connection from 127.0.0.1:60732 (active threads: 52)
+[2026-04-23 09:42:50] [INFO  ] REQUEST  127.0.0.1:60732 -> CONNECT static.doubleclick.net:443
+[2026-04-23 09:42:50] [INFO  ] New connection from 127.0.0.1:53298 (active threads: 22)
+[2026-04-23 09:42:50] [INFO  ] REQUEST  127.0.0.1:53298 -> CONNECT www.youtube.com:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel opened 127.0.0.1:51543 to googleads.g.doubleclick.net:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel opened 127.0.0.1:60732 to static.doubleclick.net:443
+[2026-04-23 09:42:50] [INFO  ] CONNECT tunnel opened 127.0.0.1:53298 to www.youtube.com:443
+[2026-04-23 09:42:51] [INFO  ] New connection from 127.0.0.1:61882 (active threads: 23)
+[2026-04-23 09:42:51] [INFO  ] REQUEST  127.0.0.1:61882 -> CONNECT www.google.com:443
+[2026-04-23 09:42:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:61882 to www.google.com:443
+[2026-04-23 09:42:51] [INFO  ] New connection from 127.0.0.1:62336 (active threads: 24)
+[2026-04-23 09:42:51] [INFO  ] REQUEST  127.0.0.1:62336 -> CONNECT i.ytimg.com:443
+[2026-04-23 09:42:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:62336 to i.ytimg.com:443
+[2026-04-23 09:42:51] [INFO  ] New connection from 127.0.0.1:59159 (active threads: 25)
+[2026-04-23 09:42:51] [INFO  ] REQUEST  127.0.0.1:59159 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:42:51] [INFO  ] New connection from 127.0.0.1:51541 (active threads: 26)
+[2026-04-23 09:42:51] [INFO  ] REQUEST  127.0.0.1:51541 -> CONNECT www.google.com:443
+[2026-04-23 09:42:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:59159 to www.gstatic.com:443
+[2026-04-23 09:42:51] [INFO  ] CONNECT tunnel opened 127.0.0.1:51541 to www.google.com:443
+[2026-04-23 09:42:51] [INFO  ] New connection from 127.0.0.1:58874 (active threads: 27)
+[2026-04-23 09:42:51] [INFO  ] REQUEST  127.0.0.1:58874 -> CONNECT www.djemaran.edu.lb:443
+[2026-04-23 09:42:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:58874 to www.djemaran.edu.lb:443
+[2026-04-23 09:42:53] [INFO  ] New connection from 127.0.0.1:51404 (active threads: 28)
+[2026-04-23 09:42:53] [INFO  ] REQUEST  127.0.0.1:51404 -> CONNECT jnn-pa.googleapis.com:443
+[2026-04-23 09:42:53] [INFO  ] CONNECT tunnel opened 127.0.0.1:51404 to jnn-pa.googleapis.com:443
+[2026-04-23 09:42:53] [INFO  ] New connection from 127.0.0.1:56323 (active threads: 29)
+[2026-04-23 09:42:53] [INFO  ] REQUEST  127.0.0.1:56323 -> CONNECT jnn-pa.googleapis.com:443
+[2026-04-23 09:42:53] [INFO  ] CONNECT tunnel opened 127.0.0.1:56323 to jnn-pa.googleapis.com:443
+[2026-04-23 09:42:53] [INFO  ] CONNECT tunnel closed 127.0.0.1:56323 to jnn-pa.googleapis.com:443
+[2026-04-23 09:42:57] [INFO  ] New connection from 127.0.0.1:61944 (active threads: 29)
+[2026-04-23 09:42:57] [INFO  ] New connection from 127.0.0.1:51901 (active threads: 30)
+[2026-04-23 09:42:57] [INFO  ] REQUEST  127.0.0.1:61944 -> GET http://108.128.57.41:8078/
+[2026-04-23 09:42:57] [CACHE ] MISS http://108.128.57.41:8078/
+[2026-04-23 09:42:57] [INFO  ] FORWARD  -> http://108.128.57.41:8078/
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:61944 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:61944
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:49328 (active threads: 30)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:51901 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-ext.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:64071 (active threads: 31)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:64071 -> GET http://108.128.57.41:8078/ext-7.5.1/build/ext-all.js
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:49328 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all.css
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-ext.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:52068 (active threads: 32)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:52068 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/theme-classic.js
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/ext-all.js
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-ext.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:56652 (active threads: 33)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:56652 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/ext-unicommon-min.js
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/theme-classic.js
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/ext-all.js
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:65079 (active threads: 34)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:65079 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/ext-sync-min.js
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/ext-unicommon-min.js
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/theme-classic.js
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/ext-sync-min.js
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/ext-unicommon-min.js
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/ext-sync-min.js
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:51901 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:51901
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:59156 (active threads: 34)
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:49328 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:59156 -> GET http://108.128.57.41:8078/ext-7.5.1/build/packages/font-awesome-4.7.0/resources/font-awesome-all.css
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:49328
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/packages/font-awesome-4.7.0/resources/font-awesome-all.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:50576 (active threads: 35)
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:52068 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:50576 -> GET http://108.128.57.41:8078/ext-7.5.1/build/packages/font-pictos/resources/font-pictos-all.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/packages/font-awesome-4.7.0/resources/font-awesome-all.css
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:65079 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:52068
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/packages/font-pictos/resources/font-pictos-all.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:63069 (active threads: 35)
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:56652 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:63069 -> GET http://108.128.57.41:8078/ext-7.5.1/build/packages/font-awesome/resources/font-awesome-all.css
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:65079
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/packages/font-pictos/resources/font-pictos-all.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:63049 (active threads: 35)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:63049 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/sweetalert2.min.css
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:56652
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/packages/font-awesome/resources/font-awesome-all.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:56881 (active threads: 35)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:56881 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/unisweetalert2.css
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/sweetalert2.min.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/packages/font-awesome/resources/font-awesome-all.css
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/unisweetalert2.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/sweetalert2.min.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/unisweetalert2.css
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:59156 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:59156
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:65104 (active threads: 34)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:65104 -> GET http://108.128.57.41:8078/ext-7.5.1/build/packages/ux/classic/classic/resources/ux-all.css
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/packages/ux/classic/classic/resources/ux-all.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/packages/ux/classic/classic/resources/ux-all.css
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:50576 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:50576
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:51502 (active threads: 34)
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:51502 -> GET http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/calendar/build/classic/classic/resources/calendar-all.css
+[2026-04-23 09:42:58] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/calendar/build/classic/classic/resources/calendar-all.css
+[2026-04-23 09:42:58] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/calendar/build/classic/classic/resources/calendar-all.css
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:56881 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:63069 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:56881
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:63069
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:56247 (active threads: 35)
+[2026-04-23 09:42:58] [INFO  ] RESPONSE <- 127.0.0.1:63049 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:56247 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-xtheme-colors.css
+[2026-04-23 09:42:58] [INFO  ] New connection from 127.0.0.1:58969 (active threads: 34)
+[2026-04-23 09:42:58] [INFO  ] SENT     -> 127.0.0.1:63049
+[2026-04-23 09:42:58] [INFO  ] REQUEST  127.0.0.1:58969 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-xtheme-common.css
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-xtheme-colors.css
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:61434 (active threads: 35)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:61434 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all_1.css
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-xtheme-common.css
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-xtheme-colors.css
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all_1.css
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/css/uni-xtheme-common.css
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all_1.css
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:65104 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:65104
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:55810 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:55810 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all_2.css
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all_2.css
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/theme-classic-all_2.css
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:51502 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:51502
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:49982 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:49982 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/locale/locale-en_GB.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/locale/locale-en_GB.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/locale/locale-en_GB.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:56247 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:56247
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:58969 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:63749 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:58969
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:63749 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/jquery-3.6.4.min.js
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:50443 (active threads: 35)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:50443 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/MaskedInput/jquery.inputmask.min.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/jquery-3.6.4.min.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/MaskedInput/jquery.inputmask.min.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/jquery-3.6.4.min.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/MaskedInput/jquery.inputmask.min.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:55810 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:55810
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:56126 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:56126 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/autoNumeric/autoNumeric-1.9.35.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/autoNumeric/autoNumeric-1.9.35.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/jQuery/autoNumeric/autoNumeric-1.9.35.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:61434 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:61434
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:49982 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:49982
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:51468 (active threads: 33)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:51468 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/sweetalert2.min.js
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:63813 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:63813 -> GET http://108.128.57.41:8078/ext-7.5.1/build/packages/ux/classic/ux.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/sweetalert2.min.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/packages/ux/classic/ux.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/sweetalert/sweetalert2.min.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/packages/ux/classic/ux.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:50443 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:50443
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:51057 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:51057 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/ext-treenode-plugin.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/ext-treenode-plugin.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/ext-treenode-plugin.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:63749 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:63749
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:58000 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:58000 -> GET http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/exporter/build/classic/exporter.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/exporter/build/classic/exporter.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/exporter/build/classic/exporter.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:56126 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:56126
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:51468 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:64992 (active threads: 35)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:64992 -> GET http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/calendar/build/classic/calendar.js
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:51468
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:58035 (active threads: 35)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:58035 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/ext-unigui-min.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/calendar/build/classic/calendar.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/ext-unigui-min.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:51057 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/ext-addons/packages/calendar/build/classic/calendar.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/ext-unigui-min.js
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:51057
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:52367 (active threads: 35)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:52367 -> GET http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:63813 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:63813
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:52407 (active threads: 34)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:52407 -> GET http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:64071 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:64071
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:52367 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:52367
+[2026-04-23 09:42:59] [INFO  ] New connection from 127.0.0.1:53447 (active threads: 33)
+[2026-04-23 09:42:59] [INFO  ] REQUEST  127.0.0.1:53447 -> GET http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:58000 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [CACHE ] MISS http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:58000
+[2026-04-23 09:42:59] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:64992 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:64992
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:58035 status=HTTP/1.1 200 OK
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:58035
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:52407 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:42:59] [INFO  ] SENT     -> 127.0.0.1:52407
+[2026-04-23 09:42:59] [INFO  ] RESPONSE <- 127.0.0.1:53447 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:53447
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:59971 (active threads: 29)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:59971 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:62023 (active threads: 30)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:62023 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:54087 (active threads: 31)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:54087 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:62996 (active threads: 32)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:62996 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:57774 (active threads: 33)
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:57774 -> GET http://108.128.57.41:8078/uni-1.95.0.1583/images/loading.gif
+[2026-04-23 09:43:00] [CACHE ] MISS http://108.128.57.41:8078/uni-1.95.0.1583/images/loading.gif
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/uni-1.95.0.1583/images/loading.gif
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:63907 (active threads: 34)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:63907 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/images/form/text-bg.gif
+[2026-04-23 09:43:00] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/images/form/text-bg.gif
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/images/form/text-bg.gif
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:59971 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:59971
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:61303 (active threads: 34)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:61303 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__D8086A2BF86BB63DD074D6AF.png
+[2026-04-23 09:43:00] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__D8086A2BF86BB63DD074D6AF.png
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__D8086A2BF86BB63DD074D6AF.png
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:62023 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:62023
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:62237 (active threads: 35)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:62237 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__593911506B7F5DF1C4B7D0DA.png
+[2026-04-23 09:43:00] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__593911506B7F5DF1C4B7D0DA.png
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:62996 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__593911506B7F5DF1C4B7D0DA.png
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:57774 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:54087 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:62996
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:55210 (active threads: 35)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:55210 -> GET http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/images/grid/loading.gif
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:57774
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:54087
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:61323 (active threads: 35)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:61323 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__138F27F03A44D45E4E63A2BB.png
+[2026-04-23 09:43:00] [CACHE ] MISS http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/images/grid/loading.gif
+[2026-04-23 09:43:00] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__138F27F03A44D45E4E63A2BB.png
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/ext-7.5.1/build/classic/theme-classic/resources/images/grid/loading.gif
+[2026-04-23 09:43:00] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n0/res/__138F27F03A44D45E4E63A2BB.png
+[2026-04-23 09:43:00] [INFO  ] New connection from 127.0.0.1:49681 (active threads: 34)
+[2026-04-23 09:43:00] [INFO  ] REQUEST  127.0.0.1:49681 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:63907 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:63907
+[2026-04-23 09:43:00] [INFO  ] CONNECT tunnel opened 127.0.0.1:49681 to content-autofill.googleapis.com:443
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:61303 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:61303
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:62237 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:62237
+[2026-04-23 09:43:00] [INFO  ] RESPONSE <- 127.0.0.1:55210 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:00] [INFO  ] SENT     -> 127.0.0.1:55210
+[2026-04-23 09:43:01] [INFO  ] RESPONSE <- 127.0.0.1:61323 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:01] [INFO  ] SENT     -> 127.0.0.1:61323
+[2026-04-23 09:43:01] [INFO  ] New connection from 127.0.0.1:58517 (active threads: 30)
+[2026-04-23 09:43:01] [INFO  ] REQUEST  127.0.0.1:58517 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_XKwBRVlO2r112FD0A84/favicon.ico
+[2026-04-23 09:43:01] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_XKwBRVlO2r112FD0A84/favicon.ico
+[2026-04-23 09:43:01] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_XKwBRVlO2r112FD0A84/favicon.ico
+[2026-04-23 09:43:01] [INFO  ] RESPONSE <- 127.0.0.1:58517 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:01] [INFO  ] SENT     -> 127.0.0.1:58517
+[2026-04-23 09:43:01] [INFO  ] CONNECT tunnel closed 127.0.0.1:51541 to www.google.com:443
+[2026-04-23 09:43:07] [INFO  ] New connection from 127.0.0.1:60963 (active threads: 29)
+[2026-04-23 09:43:07] [INFO  ] REQUEST  127.0.0.1:60963 -> CONNECT google.com:443
+[2026-04-23 09:43:07] [INFO  ] New connection from 127.0.0.1:60404 (active threads: 30)
+[2026-04-23 09:43:07] [INFO  ] REQUEST  127.0.0.1:60404 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:43:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:60963 to google.com:443
+[2026-04-23 09:43:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:60404 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:43:08] [INFO  ] New connection from 127.0.0.1:54993 (active threads: 31)
+[2026-04-23 09:43:08] [INFO  ] New connection from 127.0.0.1:64924 (active threads: 32)
+[2026-04-23 09:43:08] [INFO  ] REQUEST  127.0.0.1:54993 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:08] [INFO  ] REQUEST  127.0.0.1:64924 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:08] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:08] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:43:08] [INFO  ] New connection from 127.0.0.1:62474 (active threads: 33)
+[2026-04-23 09:43:08] [INFO  ] REQUEST  127.0.0.1:62474 -> CONNECT www.google.com:443
+[2026-04-23 09:43:08] [INFO  ] CONNECT tunnel opened 127.0.0.1:62474 to www.google.com:443
+[2026-04-23 09:43:08] [INFO  ] RESPONSE <- 127.0.0.1:64924 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:43:08] [INFO  ] SENT     -> 127.0.0.1:64924
+[2026-04-23 09:43:08] [INFO  ] RESPONSE <- 127.0.0.1:54993 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:43:08] [INFO  ] SENT     -> 127.0.0.1:54993
+[2026-04-23 09:43:14] [INFO  ] New connection from 127.0.0.1:59647 (active threads: 32)
+[2026-04-23 09:43:14] [INFO  ] New connection from 127.0.0.1:60220 (active threads: 33)
+[2026-04-23 09:43:14] [INFO  ] REQUEST  127.0.0.1:59647 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:43:14] [INFO  ] REQUEST  127.0.0.1:60220 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:43:14] [INFO  ] CONNECT tunnel opened 127.0.0.1:59647 to fonts.googleapis.com:443
+[2026-04-23 09:43:14] [INFO  ] CONNECT tunnel opened 127.0.0.1:60220 to fonts.gstatic.com:443
+[2026-04-23 09:43:14] [INFO  ] New connection from 127.0.0.1:65086 (active threads: 34)
+[2026-04-23 09:43:14] [INFO  ] REQUEST  127.0.0.1:65086 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:43:14] [INFO  ] CONNECT tunnel opened 127.0.0.1:65086 to fonts.gstatic.com:443
+[2026-04-23 09:43:17] [INFO  ] CONNECT tunnel closed 127.0.0.1:54724 to odc.officeapps.live.com:443
+[2026-04-23 09:43:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:62474 to www.google.com:443
+[2026-04-23 09:43:20] [INFO  ] New connection from 127.0.0.1:55484 (active threads: 33)
+[2026-04-23 09:43:20] [INFO  ] REQUEST  127.0.0.1:55484 -> GET http://ipv6.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:20] [CACHE ] MISS http://ipv6.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:20] [INFO  ] FORWARD  -> http://ipv6.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:20] [ERROR ] connect to ipv6.msftncsi.com:80: gaierror: [Errno 11001] getaddrinfo failed
+[2026-04-23 09:43:20] [INFO  ] New connection from 127.0.0.1:55486 (active threads: 33)
+[2026-04-23 09:43:20] [INFO  ] REQUEST  127.0.0.1:55486 -> GET http://ipv6.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:20] [CACHE ] MISS http://ipv6.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:20] [INFO  ] FORWARD  -> http://ipv6.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:20] [ERROR ] connect to ipv6.msftncsi.com:80: gaierror: [Errno 11001] getaddrinfo failed
+[2026-04-23 09:43:21] [INFO  ] New connection from 127.0.0.1:55488 (active threads: 33)
+[2026-04-23 09:43:21] [INFO  ] REQUEST  127.0.0.1:55488 -> GET http://www.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:21] [CACHE ] MISS http://www.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:21] [INFO  ] FORWARD  -> http://www.msftncsi.com/connecttest.txt
+[2026-04-23 09:43:21] [INFO  ] RESPONSE <- 127.0.0.1:55488 status=HTTP/1.1 200 OK
+[2026-04-23 09:43:21] [INFO  ] SENT     -> 127.0.0.1:55488
+[2026-04-23 09:43:25] [INFO  ] New connection from 127.0.0.1:56339 (active threads: 33)
+[2026-04-23 09:43:25] [INFO  ] REQUEST  127.0.0.1:56339 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:43:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:56339 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:43:38] [INFO  ] New connection from 127.0.0.1:54620 (active threads: 34)
+[2026-04-23 09:43:38] [INFO  ] REQUEST  127.0.0.1:54620 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:43:38] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:43:38] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:43:49] [INFO  ] RESPONSE <- 127.0.0.1:54620 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:43:49] [INFO  ] SENT     -> 127.0.0.1:54620
+[2026-04-23 09:43:49] [INFO  ] New connection from 127.0.0.1:53530 (active threads: 34)
+[2026-04-23 09:43:49] [INFO  ] REQUEST  127.0.0.1:53530 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:43:49] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:43:49] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:43:49] [INFO  ] New connection from 127.0.0.1:53489 (active threads: 35)
+[2026-04-23 09:43:49] [INFO  ] REQUEST  127.0.0.1:53489 -> CONNECT www.google.com:443
+[2026-04-23 09:43:50] [INFO  ] New connection from 127.0.0.1:59221 (active threads: 36)
+[2026-04-23 09:43:50] [INFO  ] CONNECT tunnel opened 127.0.0.1:53489 to www.google.com:443
+[2026-04-23 09:43:50] [INFO  ] REQUEST  127.0.0.1:59221 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:43:50] [INFO  ] CONNECT tunnel opened 127.0.0.1:59221 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:43:55] [INFO  ] CONNECT tunnel closed 127.0.0.1:58302 to main.vscode-cdn.net:443
+[2026-04-23 09:43:57] [INFO  ] CONNECT tunnel closed 127.0.0.1:57733 to ntp.msn.com:443
+[2026-04-23 09:43:58] [INFO  ] CONNECT tunnel closed 127.0.0.1:50605 to api.msn.com:443
+[2026-04-23 09:43:59] [INFO  ] RESPONSE <- 127.0.0.1:53530 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:43:59] [INFO  ] SENT     -> 127.0.0.1:53530
+[2026-04-23 09:43:59] [INFO  ] CONNECT tunnel closed 127.0.0.1:55182 to assets.msn.com:443
+[2026-04-23 09:44:00] [INFO  ] CONNECT tunnel closed 127.0.0.1:53489 to www.google.com:443
+[2026-04-23 09:44:02] [INFO  ] New connection from 127.0.0.1:53889 (active threads: 31)
+[2026-04-23 09:44:02] [INFO  ] REQUEST  127.0.0.1:53889 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:44:02] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:44:02] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:44:02] [INFO  ] CONNECT tunnel closed 127.0.0.1:63853 to assets.msn.com:443
+[2026-04-23 09:44:03] [INFO  ] CONNECT tunnel closed 127.0.0.1:64739 to th.bing.com:443
+[2026-04-23 09:44:03] [INFO  ] CONNECT tunnel closed 127.0.0.1:55312 to img-s-msn-com.akamaized.net:443
+[2026-04-23 09:44:03] [INFO  ] CONNECT tunnel closed 127.0.0.1:58400 to ent-nfc-api.msn.com:443
+[2026-04-23 09:44:04] [INFO  ] CONNECT tunnel closed 127.0.0.1:55561 to srtb.msn.com:443
+[2026-04-23 09:44:04] [INFO  ] CONNECT tunnel closed 127.0.0.1:51441 to c.bing.com:443
+[2026-04-23 09:44:05] [INFO  ] CONNECT tunnel closed 127.0.0.1:62755 to mamservice.manage.microsoft.com:443
+[2026-04-23 09:44:07] [INFO  ] New connection from 127.0.0.1:53647 (active threads: 25)
+[2026-04-23 09:44:07] [INFO  ] REQUEST  127.0.0.1:53647 -> CONNECT disc501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:44:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:53647 to disc501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:44:09] [INFO  ] New connection from 127.0.0.1:64659 (active threads: 26)
+[2026-04-23 09:44:09] [INFO  ] REQUEST  127.0.0.1:64659 -> CONNECT browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:44:09] [INFO  ] CONNECT tunnel opened 127.0.0.1:64659 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:44:12] [INFO  ] RESPONSE <- 127.0.0.1:53889 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:44:12] [INFO  ] SENT     -> 127.0.0.1:53889
+[2026-04-23 09:44:12] [INFO  ] New connection from 127.0.0.1:49424 (active threads: 26)
+[2026-04-23 09:44:12] [INFO  ] REQUEST  127.0.0.1:49424 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:44:12] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:44:12] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:44:15] [INFO  ] CONNECT tunnel closed 127.0.0.1:53647 to disc501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 09:44:16] [INFO  ] CONNECT tunnel closed 127.0.0.1:59647 to fonts.googleapis.com:443
+[2026-04-23 09:44:16] [INFO  ] CONNECT tunnel closed 127.0.0.1:60220 to fonts.gstatic.com:443
+[2026-04-23 09:44:16] [INFO  ] CONNECT tunnel closed 127.0.0.1:65086 to fonts.gstatic.com:443
+[2026-04-23 09:44:16] [INFO  ] New connection from 127.0.0.1:62979 (active threads: 26)
+[2026-04-23 09:44:16] [INFO  ] REQUEST  127.0.0.1:62979 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:44:16] [INFO  ] CONNECT tunnel opened 127.0.0.1:62979 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:44:22] [INFO  ] RESPONSE <- 127.0.0.1:49424 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:44:22] [INFO  ] SENT     -> 127.0.0.1:49424
+[2026-04-23 09:44:26] [INFO  ] New connection from 127.0.0.1:56762 (active threads: 23)
+[2026-04-23 09:44:26] [INFO  ] REQUEST  127.0.0.1:56762 -> CONNECT www.google.com:443
+[2026-04-23 09:44:26] [INFO  ] CONNECT tunnel opened 127.0.0.1:56762 to www.google.com:443
+[2026-04-23 09:44:28] [INFO  ] New connection from 127.0.0.1:62796 (active threads: 24)
+[2026-04-23 09:44:28] [INFO  ] REQUEST  127.0.0.1:62796 -> CONNECT www.google.com:443
+[2026-04-23 09:44:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:62796 to www.google.com:443
+[2026-04-23 09:44:28] [INFO  ] New connection from 127.0.0.1:53073 (active threads: 25)
+[2026-04-23 09:44:28] [INFO  ] REQUEST  127.0.0.1:53073 -> CONNECT lh3.google.com:443
+[2026-04-23 09:44:28] [INFO  ] New connection from 127.0.0.1:50253 (active threads: 26)
+[2026-04-23 09:44:28] [INFO  ] REQUEST  127.0.0.1:50253 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:44:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:53073 to lh3.google.com:443
+[2026-04-23 09:44:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:50253 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:44:28] [INFO  ] New connection from 127.0.0.1:50320 (active threads: 27)
+[2026-04-23 09:44:28] [INFO  ] REQUEST  127.0.0.1:50320 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:44:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:50320 to lh3.googleusercontent.com:443
+[2026-04-23 09:44:29] [INFO  ] New connection from 127.0.0.1:59313 (active threads: 28)
+[2026-04-23 09:44:29] [INFO  ] REQUEST  127.0.0.1:59313 -> CONNECT djemaran.edu.lb:443
+[2026-04-23 09:44:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:59313 to djemaran.edu.lb:443
+[2026-04-23 09:44:29] [INFO  ] New connection from 127.0.0.1:64402 (active threads: 29)
+[2026-04-23 09:44:29] [INFO  ] REQUEST  127.0.0.1:64402 -> CONNECT play.google.com:443
+[2026-04-23 09:44:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:64402 to play.google.com:443
+[2026-04-23 09:44:29] [INFO  ] New connection from 127.0.0.1:52571 (active threads: 30)
+[2026-04-23 09:44:29] [INFO  ] REQUEST  127.0.0.1:52571 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:44:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:52571 to fonts.gstatic.com:443
+[2026-04-23 09:44:35] [INFO  ] New connection from 127.0.0.1:63065 (active threads: 31)
+[2026-04-23 09:44:35] [INFO  ] New connection from 127.0.0.1:56410 (active threads: 32)
+[2026-04-23 09:44:35] [INFO  ] REQUEST  127.0.0.1:63065 -> GET http://108.128.57.41:8078/
+[2026-04-23 09:44:35] [CACHE ] MISS http://108.128.57.41:8078/
+[2026-04-23 09:44:35] [INFO  ] FORWARD  -> http://108.128.57.41:8078/
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:63065 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:63065
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:55541 (active threads: 32)
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:56410 -> GET http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:55541 -> GET http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:52782 (active threads: 33)
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:52782 -> GET http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:44:36] [CACHE ] MISS http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:44:36] [CACHE ] MISS http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:44:36] [CACHE ] MISS http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:55541 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:55541
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:56410 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:56410
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:52782 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:52782
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:57672 (active threads: 31)
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:57672 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:53998 (active threads: 32)
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:53998 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:60639 (active threads: 33)
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:60639 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:57869 (active threads: 34)
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:57869 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] New connection from 127.0.0.1:56791 (active threads: 35)
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:36] [INFO  ] REQUEST  127.0.0.1:56791 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_2P8uDBE6ny112FD0AF5/favicon.ico
+[2026-04-23 09:44:36] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_2P8uDBE6ny112FD0AF5/favicon.ico
+[2026-04-23 09:44:36] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_2P8uDBE6ny112FD0AF5/favicon.ico
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:57672 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:57672
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:53998 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:53998
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:56791 status=HTTP/1.1 200 OK
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:60639 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:56791
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:60639
+[2026-04-23 09:44:36] [INFO  ] RESPONSE <- 127.0.0.1:57869 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:36] [INFO  ] SENT     -> 127.0.0.1:57869
+[2026-04-23 09:44:43] [INFO  ] New connection from 127.0.0.1:49176 (active threads: 31)
+[2026-04-23 09:44:43] [INFO  ] REQUEST  127.0.0.1:49176 -> CONNECT v10.events.data.microsoft.com:443
+[2026-04-23 09:44:44] [INFO  ] CONNECT tunnel opened 127.0.0.1:49176 to v10.events.data.microsoft.com:443
+[2026-04-23 09:44:45] [INFO  ] CONNECT tunnel closed 127.0.0.1:49176 to v10.events.data.microsoft.com:443
+[2026-04-23 09:44:47] [INFO  ] New connection from 127.0.0.1:60533 (active threads: 31)
+[2026-04-23 09:44:47] [INFO  ] REQUEST  127.0.0.1:60533 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:47] [INFO  ] New connection from 127.0.0.1:51370 (active threads: 32)
+[2026-04-23 09:44:47] [INFO  ] REQUEST  127.0.0.1:51370 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:47] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:47] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:44:48] [INFO  ] RESPONSE <- 127.0.0.1:60533 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:48] [INFO  ] SENT     -> 127.0.0.1:60533
+[2026-04-23 09:44:48] [INFO  ] RESPONSE <- 127.0.0.1:51370 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:44:48] [INFO  ] SENT     -> 127.0.0.1:51370
+[2026-04-23 09:45:01] [ADMIN ] Blacklisted url: DJEMARAN.EDU.LB
+[2026-04-23 09:45:09] [INFO  ] CONNECT tunnel closed 127.0.0.1:64659 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:45:12] [INFO  ] New connection from 127.0.0.1:62640 (active threads: 30)
+[2026-04-23 09:45:12] [INFO  ] New connection from 127.0.0.1:49564 (active threads: 31)
+[2026-04-23 09:45:12] [INFO  ] REQUEST  127.0.0.1:62640 -> CONNECT encrypted-tbn0.gstatic.com:443
+[2026-04-23 09:45:12] [INFO  ] REQUEST  127.0.0.1:49564 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:45:12] [INFO  ] CONNECT tunnel opened 127.0.0.1:49564 to lh3.googleusercontent.com:443
+[2026-04-23 09:45:12] [INFO  ] CONNECT tunnel opened 127.0.0.1:62640 to encrypted-tbn0.gstatic.com:443
+[2026-04-23 09:45:16] [INFO  ] New connection from 127.0.0.1:59428 (active threads: 32)
+[2026-04-23 09:45:16] [INFO  ] REQUEST  127.0.0.1:59428 -> CONNECT www.google-analytics.com:443
+[2026-04-23 09:45:16] [INFO  ] CONNECT tunnel opened 127.0.0.1:59428 to www.google-analytics.com:443
+[2026-04-23 09:45:22] [INFO  ] New connection from 127.0.0.1:59395 (active threads: 33)
+[2026-04-23 09:45:22] [INFO  ] REQUEST  127.0.0.1:59395 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:45:22] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:45:22] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:45:24] [ADMIN ] Blacklisted url: haigazian.edu.lb
+[2026-04-23 09:45:26] [INFO  ] New connection from 127.0.0.1:57319 (active threads: 34)
+[2026-04-23 09:45:26] [INFO  ] REQUEST  127.0.0.1:57319 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:45:26] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:60336 (active threads: 34)
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:60754 (active threads: 35)
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:60336 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:60754 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:52039 (active threads: 36)
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:52039 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:45:27] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:52003 (active threads: 37)
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:52003 -> CONNECT www.googletagmanager.com:443
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:50305 (active threads: 37)
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:50305 -> CONNECT cdn.jsdelivr.net:443
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:52595 (active threads: 38)
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:52595 -> CONNECT www.google.com:443
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:62641 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:62641 (active threads: 39)
+[2026-04-23 09:45:27] [INFO  ] New connection from 127.0.0.1:57945 (active threads: 40)
+[2026-04-23 09:45:27] [INFO  ] REQUEST  127.0.0.1:57945 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:45:27] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 09:45:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:60754 to fonts.googleapis.com:443
+[2026-04-23 09:45:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:52039 to fonts.gstatic.com:443
+[2026-04-23 09:45:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:52003 to www.googletagmanager.com:443
+[2026-04-23 09:45:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:52595 to www.google.com:443
+[2026-04-23 09:45:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:62641 to www.gstatic.com:443
+[2026-04-23 09:45:27] [INFO  ] CONNECT tunnel opened 127.0.0.1:50305 to cdn.jsdelivr.net:443
+[2026-04-23 09:45:28] [INFO  ] New connection from 127.0.0.1:53204 (active threads: 40)
+[2026-04-23 09:45:28] [INFO  ] REQUEST  127.0.0.1:53204 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:45:28] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 09:45:28] [INFO  ] New connection from 127.0.0.1:57920 (active threads: 40)
+[2026-04-23 09:45:28] [INFO  ] REQUEST  127.0.0.1:57920 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:45:28] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 09:45:31] [INFO  ] CONNECT tunnel closed 127.0.0.1:52571 to fonts.gstatic.com:443
+[2026-04-23 09:45:31] [INFO  ] CONNECT tunnel closed 127.0.0.1:59313 to djemaran.edu.lb:443
+[2026-04-23 09:45:31] [INFO  ] New connection from 127.0.0.1:62987 (active threads: 40)
+[2026-04-23 09:45:31] [INFO  ] REQUEST  127.0.0.1:62987 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:45:31] [INFO  ] CONNECT tunnel opened 127.0.0.1:62987 to fonts.gstatic.com:443
+[2026-04-23 09:45:32] [INFO  ] RESPONSE <- 127.0.0.1:59395 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:45:32] [INFO  ] SENT     -> 127.0.0.1:59395
+[2026-04-23 09:45:37] [INFO  ] CONNECT tunnel closed 127.0.0.1:52595 to www.google.com:443
+[2026-04-23 09:45:38] [ADMIN ] Un-blacklisted url: haigazian.edu.lb
+[2026-04-23 09:45:39] [ADMIN ] Un-blacklisted url: djemaran.edu.lb
+[2026-04-23 09:45:48] [INFO  ] New connection from 127.0.0.1:54754 (active threads: 37)
+[2026-04-23 09:45:48] [INFO  ] New connection from 127.0.0.1:55178 (active threads: 38)
+[2026-04-23 09:45:48] [INFO  ] REQUEST  127.0.0.1:54754 -> GET http://108.128.57.41:8078/
+[2026-04-23 09:45:48] [CACHE ] MISS http://108.128.57.41:8078/
+[2026-04-23 09:45:48] [INFO  ] FORWARD  -> http://108.128.57.41:8078/
+[2026-04-23 09:45:49] [INFO  ] RESPONSE <- 127.0.0.1:54754 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:49] [INFO  ] SENT     -> 127.0.0.1:54754
+[2026-04-23 09:45:49] [INFO  ] New connection from 127.0.0.1:59253 (active threads: 38)
+[2026-04-23 09:45:49] [INFO  ] REQUEST  127.0.0.1:55178 -> GET http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:45:49] [INFO  ] New connection from 127.0.0.1:59382 (active threads: 39)
+[2026-04-23 09:45:49] [INFO  ] REQUEST  127.0.0.1:59253 -> GET http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:45:49] [CACHE ] MISS http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:45:49] [INFO  ] REQUEST  127.0.0.1:59382 -> GET http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:45:49] [CACHE ] MISS http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:45:49] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:45:49] [CACHE ] MISS http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:45:49] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:45:49] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:55178 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:55178
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:59253 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:59382 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:59253
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:59382
+[2026-04-23 09:45:50] [INFO  ] New connection from 127.0.0.1:64575 (active threads: 37)
+[2026-04-23 09:45:50] [INFO  ] REQUEST  127.0.0.1:64575 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] New connection from 127.0.0.1:53266 (active threads: 38)
+[2026-04-23 09:45:50] [INFO  ] REQUEST  127.0.0.1:53266 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] New connection from 127.0.0.1:49179 (active threads: 39)
+[2026-04-23 09:45:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:50305 to cdn.jsdelivr.net:443
+[2026-04-23 09:45:50] [INFO  ] REQUEST  127.0.0.1:49179 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] New connection from 127.0.0.1:63896 (active threads: 40)
+[2026-04-23 09:45:50] [INFO  ] REQUEST  127.0.0.1:63896 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [INFO  ] CONNECT tunnel closed 127.0.0.1:60754 to fonts.googleapis.com:443
+[2026-04-23 09:45:50] [INFO  ] New connection from 127.0.0.1:56367 (active threads: 40)
+[2026-04-23 09:45:50] [INFO  ] REQUEST  127.0.0.1:56367 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_AaTIrEk4wG112FD0B4A/favicon.ico
+[2026-04-23 09:45:50] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:50] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_AaTIrEk4wG112FD0B4A/favicon.ico
+[2026-04-23 09:45:50] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n0/0_AaTIrEk4wG112FD0B4A/favicon.ico
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:64575 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:64575
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:53266 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:53266
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:49179 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:56367 status=HTTP/1.1 200 OK
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:49179
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:56367
+[2026-04-23 09:45:50] [INFO  ] RESPONSE <- 127.0.0.1:63896 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:50] [INFO  ] SENT     -> 127.0.0.1:63896
+[2026-04-23 09:45:54] [INFO  ] New connection from 127.0.0.1:65005 (active threads: 35)
+[2026-04-23 09:45:54] [INFO  ] New connection from 127.0.0.1:59236 (active threads: 36)
+[2026-04-23 09:45:54] [INFO  ] REQUEST  127.0.0.1:65005 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:54] [INFO  ] REQUEST  127.0.0.1:59236 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:54] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:54] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:45:55] [INFO  ] RESPONSE <- 127.0.0.1:65005 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:55] [INFO  ] SENT     -> 127.0.0.1:65005
+[2026-04-23 09:45:55] [INFO  ] RESPONSE <- 127.0.0.1:59236 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:45:55] [INFO  ] SENT     -> 127.0.0.1:59236
+[2026-04-23 09:45:56] [INFO  ] CONNECT tunnel closed 127.0.0.1:54716 to sb.scorecardresearch.com:443
+[2026-04-23 09:46:03] [INFO  ] CONNECT tunnel closed 127.0.0.1:61606 to edge.microsoft.com:443
+[2026-04-23 09:46:06] [ADMIN ] Blacklisted ip: 108.128.57.41
+[2026-04-23 09:46:11] [INFO  ] CONNECT tunnel closed 127.0.0.1:55517 to edge.microsoft.com:443
+[2026-04-23 09:46:11] [INFO  ] New connection from 127.0.0.1:57002 (active threads: 32)
+[2026-04-23 09:46:11] [INFO  ] New connection from 127.0.0.1:64314 (active threads: 33)
+[2026-04-23 09:46:11] [INFO  ] REQUEST  127.0.0.1:57002 -> GET http://108.128.57.41:8078/
+[2026-04-23 09:46:11] [CACHE ] MISS http://108.128.57.41:8078/
+[2026-04-23 09:46:11] [INFO  ] FORWARD  -> http://108.128.57.41:8078/
+[2026-04-23 09:46:12] [INFO  ] RESPONSE <- 127.0.0.1:57002 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:12] [INFO  ] SENT     -> 127.0.0.1:57002
+[2026-04-23 09:46:12] [INFO  ] New connection from 127.0.0.1:50249 (active threads: 33)
+[2026-04-23 09:46:12] [INFO  ] New connection from 127.0.0.1:61924 (active threads: 34)
+[2026-04-23 09:46:12] [INFO  ] REQUEST  127.0.0.1:64314 -> GET http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:46:12] [INFO  ] REQUEST  127.0.0.1:50249 -> GET http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:46:12] [INFO  ] REQUEST  127.0.0.1:61924 -> GET http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:46:12] [CACHE ] MISS http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:46:12] [CACHE ] MISS http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:46:12] [CACHE ] MISS http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:46:12] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/swfobject.js
+[2026-04-23 09:46:12] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/player.swf
+[2026-04-23 09:46:12] [INFO  ] FORWARD  -> http://108.128.57.41:8078/files/excel-grid-plugin.js
+[2026-04-23 09:46:12] [INFO  ] RESPONSE <- 127.0.0.1:64314 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:46:12] [INFO  ] SENT     -> 127.0.0.1:64314
+[2026-04-23 09:46:12] [INFO  ] RESPONSE <- 127.0.0.1:50249 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:46:13] [INFO  ] SENT     -> 127.0.0.1:50249
+[2026-04-23 09:46:13] [INFO  ] RESPONSE <- 127.0.0.1:61924 status=HTTP/1.1 404 Not Found
+[2026-04-23 09:46:13] [INFO  ] SENT     -> 127.0.0.1:61924
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:63806 (active threads: 32)
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:63806 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:51345 (active threads: 33)
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:65165 (active threads: 34)
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:51345 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__D8086A2BF86BB63DD074D6AF.png
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:65165 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__593911506B7F5DF1C4B7D0DA.png
+[2026-04-23 09:46:13] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__D8086A2BF86BB63DD074D6AF.png
+[2026-04-23 09:46:13] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__593911506B7F5DF1C4B7D0DA.png
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__D8086A2BF86BB63DD074D6AF.png
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:63861 (active threads: 35)
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__593911506B7F5DF1C4B7D0DA.png
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:63861 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] CONNECT tunnel closed 127.0.0.1:52039 to fonts.gstatic.com:443
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:52712 (active threads: 36)
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:52712 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:61620 (active threads: 36)
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:61620 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:13] [INFO  ] RESPONSE <- 127.0.0.1:51345 status=HTTP/1.1 200 OK
+[2026-04-23 09:46:13] [INFO  ] SENT     -> 127.0.0.1:51345
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:54578 (active threads: 36)
+[2026-04-23 09:46:13] [INFO  ] RESPONSE <- 127.0.0.1:65165 status=HTTP/1.1 200 OK
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:54578 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__138F27F03A44D45E4E63A2BB.png
+[2026-04-23 09:46:13] [INFO  ] SENT     -> 127.0.0.1:65165
+[2026-04-23 09:46:13] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__138F27F03A44D45E4E63A2BB.png
+[2026-04-23 09:46:13] [INFO  ] New connection from 127.0.0.1:56297 (active threads: 37)
+[2026-04-23 09:46:13] [INFO  ] REQUEST  127.0.0.1:56297 -> GET http://108.128.57.41:8078/cache/hraanweb_exe/n1/1_65nIuIOjLg112FD0B65/favicon.ico
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n1/res/__138F27F03A44D45E4E63A2BB.png
+[2026-04-23 09:46:13] [CACHE ] MISS http://108.128.57.41:8078/cache/hraanweb_exe/n1/1_65nIuIOjLg112FD0B65/favicon.ico
+[2026-04-23 09:46:13] [INFO  ] FORWARD  -> http://108.128.57.41:8078/cache/hraanweb_exe/n1/1_65nIuIOjLg112FD0B65/favicon.ico
+[2026-04-23 09:46:13] [INFO  ] RESPONSE <- 127.0.0.1:56297 status=HTTP/1.1 200 OK
+[2026-04-23 09:46:13] [INFO  ] SENT     -> 127.0.0.1:56297
+[2026-04-23 09:46:13] [INFO  ] RESPONSE <- 127.0.0.1:54578 status=HTTP/1.1 200 OK
+[2026-04-23 09:46:13] [INFO  ] SENT     -> 127.0.0.1:54578
+[2026-04-23 09:46:16] [INFO  ] RESPONSE <- 127.0.0.1:63806 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:16] [INFO  ] RESPONSE <- 127.0.0.1:52712 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:16] [INFO  ] SENT     -> 127.0.0.1:63806
+[2026-04-23 09:46:16] [INFO  ] SENT     -> 127.0.0.1:52712
+[2026-04-23 09:46:16] [INFO  ] RESPONSE <- 127.0.0.1:63861 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:16] [INFO  ] SENT     -> 127.0.0.1:63861
+[2026-04-23 09:46:16] [INFO  ] RESPONSE <- 127.0.0.1:61620 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:16] [INFO  ] SENT     -> 127.0.0.1:61620
+[2026-04-23 09:46:18] [INFO  ] New connection from 127.0.0.1:56667 (active threads: 31)
+[2026-04-23 09:46:19] [INFO  ] New connection from 127.0.0.1:56042 (active threads: 32)
+[2026-04-23 09:46:19] [INFO  ] REQUEST  127.0.0.1:56667 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:19] [INFO  ] REQUEST  127.0.0.1:56042 -> POST http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:19] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:19] [INFO  ] FORWARD  -> http://108.128.57.41:8078/HandleEvent
+[2026-04-23 09:46:19] [INFO  ] RESPONSE <- 127.0.0.1:56042 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:19] [INFO  ] RESPONSE <- 127.0.0.1:56667 status=HTTP/1.1 200 HTTP/1.1 200 OK
+[2026-04-23 09:46:19] [INFO  ] SENT     -> 127.0.0.1:56042
+[2026-04-23 09:46:19] [INFO  ] SENT     -> 127.0.0.1:56667
+[2026-04-23 09:46:19] [INFO  ] New connection from 127.0.0.1:63854 (active threads: 31)
+[2026-04-23 09:46:19] [INFO  ] REQUEST  127.0.0.1:63854 -> CONNECT edge.microsoft.com:443
+[2026-04-23 09:46:19] [INFO  ] CONNECT tunnel opened 127.0.0.1:63854 to edge.microsoft.com:443
+[2026-04-23 09:46:25] [INFO  ] New connection from 127.0.0.1:54695 (active threads: 32)
+[2026-04-23 09:46:25] [INFO  ] REQUEST  127.0.0.1:54695 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 09:46:25] [INFO  ] CONNECT tunnel opened 127.0.0.1:54695 to www.haigazian.edu.lb:443
+[2026-04-23 09:46:26] [INFO  ] New connection from 127.0.0.1:61345 (active threads: 33)
+[2026-04-23 09:46:26] [INFO  ] REQUEST  127.0.0.1:61345 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:46:26] [INFO  ] CONNECT tunnel opened 127.0.0.1:61345 to fonts.gstatic.com:443
+[2026-04-23 09:46:26] [INFO  ] New connection from 127.0.0.1:53811 (active threads: 34)
+[2026-04-23 09:46:26] [INFO  ] REQUEST  127.0.0.1:53811 -> CONNECT www.google.com:443
+[2026-04-23 09:46:26] [INFO  ] CONNECT tunnel opened 127.0.0.1:53811 to www.google.com:443
+[2026-04-23 09:46:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:52003 to www.googletagmanager.com:443
+[2026-04-23 09:46:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:62641 to www.gstatic.com:443
+[2026-04-23 09:46:32] [INFO  ] New connection from 127.0.0.1:64536 (active threads: 33)
+[2026-04-23 09:46:32] [INFO  ] REQUEST  127.0.0.1:64536 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:46:32] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:46:32] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:46:44] [INFO  ] RESPONSE <- 127.0.0.1:64536 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:46:44] [INFO  ] SENT     -> 127.0.0.1:64536
+[2026-04-23 09:46:44] [ADMIN ] Blacklisted url: djemaran.edu.lb
+[2026-04-23 09:46:48] [INFO  ] CONNECT tunnel closed 127.0.0.1:62987 to fonts.gstatic.com:443
+[2026-04-23 09:46:48] [INFO  ] New connection from 127.0.0.1:54823 (active threads: 32)
+[2026-04-23 09:46:48] [INFO  ] REQUEST  127.0.0.1:54823 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:46:48] [INFO  ] New connection from 127.0.0.1:63545 (active threads: 33)
+[2026-04-23 09:46:48] [INFO  ] REQUEST  127.0.0.1:63545 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:46:48] [INFO  ] CONNECT tunnel opened 127.0.0.1:63545 to fonts.gstatic.com:443
+[2026-04-23 09:46:48] [INFO  ] CONNECT tunnel opened 127.0.0.1:54823 to fonts.googleapis.com:443
+[2026-04-23 09:46:49] [INFO  ] New connection from 127.0.0.1:64751 (active threads: 34)
+[2026-04-23 09:46:49] [INFO  ] REQUEST  127.0.0.1:64751 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:46:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:64751 to fonts.gstatic.com:443
+[2026-04-23 09:46:51] [INFO  ] CONNECT tunnel closed 127.0.0.1:61882 to www.google.com:443
+[2026-04-23 09:46:51] [INFO  ] CONNECT tunnel closed 127.0.0.1:62336 to i.ytimg.com:443
+[2026-04-23 09:46:51] [INFO  ] CONNECT tunnel closed 127.0.0.1:59159 to www.gstatic.com:443
+[2026-04-23 09:46:52] [INFO  ] New connection from 127.0.0.1:64060 (active threads: 32)
+[2026-04-23 09:46:52] [INFO  ] REQUEST  127.0.0.1:64060 -> CONNECT i.ytimg.com:443
+[2026-04-23 09:46:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:64060 to i.ytimg.com:443
+[2026-04-23 09:46:56] [ADMIN ] Un-blacklisted url: djemaran.edu.lb
+[2026-04-23 09:46:58] [ADMIN ] Un-blacklisted ip: 108.128.57.41
+[2026-04-23 09:47:00] [INFO  ] CONNECT tunnel closed 127.0.0.1:49681 to content-autofill.googleapis.com:443
+[2026-04-23 09:47:07] [INFO  ] CONNECT tunnel closed 127.0.0.1:60963 to google.com:443
+[2026-04-23 09:47:16] [INFO  ] New connection from 127.0.0.1:58477 (active threads: 31)
+[2026-04-23 09:47:16] [INFO  ] REQUEST  127.0.0.1:58477 -> CONNECT ogs.google.com:443
+[2026-04-23 09:47:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:58477 to ogs.google.com:443
+[2026-04-23 09:47:17] [INFO  ] New connection from 127.0.0.1:55515 (active threads: 32)
+[2026-04-23 09:47:17] [INFO  ] New connection from 127.0.0.1:51583 (active threads: 33)
+[2026-04-23 09:47:17] [INFO  ] REQUEST  127.0.0.1:55515 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:47:17] [INFO  ] REQUEST  127.0.0.1:51583 -> CONNECT ssl.gstatic.com:443
+[2026-04-23 09:47:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:55515 to www.gstatic.com:443
+[2026-04-23 09:47:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:51583 to ssl.gstatic.com:443
+[2026-04-23 09:47:20] [INFO  ] New connection from 127.0.0.1:54444 (active threads: 34)
+[2026-04-23 09:47:20] [INFO  ] REQUEST  127.0.0.1:54444 -> CONNECT v20.events.data.microsoft.com:443
+[2026-04-23 09:47:20] [INFO  ] CONNECT tunnel opened 127.0.0.1:54444 to v20.events.data.microsoft.com:443
+[2026-04-23 09:47:21] [INFO  ] CONNECT tunnel closed 127.0.0.1:54444 to v20.events.data.microsoft.com:443
+[2026-04-23 09:47:25] [INFO  ] New connection from 127.0.0.1:58891 (active threads: 34)
+[2026-04-23 09:47:25] [INFO  ] REQUEST  127.0.0.1:58891 -> CONNECT main.vscode-cdn.net:443
+[2026-04-23 09:47:26] [INFO  ] CONNECT tunnel opened 127.0.0.1:58891 to main.vscode-cdn.net:443
+[2026-04-23 09:47:28] [INFO  ] CONNECT tunnel closed 127.0.0.1:61345 to fonts.gstatic.com:443
+[2026-04-23 09:47:28] [INFO  ] New connection from 127.0.0.1:59893 (active threads: 35)
+[2026-04-23 09:47:28] [INFO  ] REQUEST  127.0.0.1:59893 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:47:28] [INFO  ] CONNECT tunnel opened 127.0.0.1:59893 to fonts.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:49989 (active threads: 35)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:49989 -> CONNECT oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:49155 (active threads: 36)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:49155 -> CONNECT lh3.google.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:63537 (active threads: 37)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:63537 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:49989 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:49155 to lh3.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:63537 to www.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:53682 (active threads: 38)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:53682 -> CONNECT www.googleadservices.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:53682 to www.googleadservices.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel closed 127.0.0.1:54823 to fonts.googleapis.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:57606 (active threads: 39)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:57606 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:57606 to lh3.googleusercontent.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel closed 127.0.0.1:63545 to fonts.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:51649 (active threads: 39)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:51649 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel closed 127.0.0.1:59893 to fonts.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:56797 (active threads: 39)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:56797 -> CONNECT history.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:51649 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:56797 to history.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel closed 127.0.0.1:64751 to fonts.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:58749 (active threads: 39)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:58749 -> CONNECT encrypted-tbn3.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel closed 127.0.0.1:64060 to i.ytimg.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:61019 (active threads: 39)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:61019 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:58749 to encrypted-tbn3.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel closed 127.0.0.1:51583 to ssl.gstatic.com:443
+[2026-04-23 09:47:29] [INFO  ] New connection from 127.0.0.1:55690 (active threads: 39)
+[2026-04-23 09:47:29] [INFO  ] REQUEST  127.0.0.1:55690 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:61019 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:29] [INFO  ] CONNECT tunnel opened 127.0.0.1:55690 to content-autofill.googleapis.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:64402 to play.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:63537 to www.gstatic.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:62796 to www.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:50320 to lh3.googleusercontent.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:53682 to www.googleadservices.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:53073 to lh3.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:49564 to lh3.googleusercontent.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:49989 to oauthaccountmanager.googleapis.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:58749 to encrypted-tbn3.gstatic.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:55515 to www.gstatic.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:57606 to lh3.googleusercontent.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:51543 to googleads.g.doubleclick.net:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:53811 to www.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:53298 to www.youtube.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:60732 to static.doubleclick.net:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:59428 to www.google-analytics.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:56797 to history.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:62640 to encrypted-tbn0.gstatic.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:55690 to content-autofill.googleapis.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:58874 to www.djemaran.edu.lb:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:49155 to lh3.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:60404 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:58477 to ogs.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:54695 to www.haigazian.edu.lb:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:61019 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:50253 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:59221 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:51649 to ogads-pa.clients6.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:62979 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:56339 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:47:30] [INFO  ] New connection from 127.0.0.1:57696 (active threads: 39)
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel closed 127.0.0.1:51404 to jnn-pa.googleapis.com:443
+[2026-04-23 09:47:30] [INFO  ] REQUEST  127.0.0.1:57696 -> CONNECT accounts.google.com:443
+[2026-04-23 09:47:30] [INFO  ] New connection from 127.0.0.1:58746 (active threads: 9)
+[2026-04-23 09:47:30] [INFO  ] REQUEST  127.0.0.1:58746 -> CONNECT www.youtube.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel opened 127.0.0.1:58746 to www.youtube.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel opened 127.0.0.1:57696 to accounts.google.com:443
+[2026-04-23 09:47:30] [INFO  ] New connection from 127.0.0.1:51158 (active threads: 10)
+[2026-04-23 09:47:30] [INFO  ] REQUEST  127.0.0.1:51158 -> CONNECT play.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel opened 127.0.0.1:51158 to play.google.com:443
+[2026-04-23 09:47:30] [INFO  ] New connection from 127.0.0.1:56739 (active threads: 11)
+[2026-04-23 09:47:30] [INFO  ] REQUEST  127.0.0.1:56739 -> CONNECT www.youtube.com:443
+[2026-04-23 09:47:30] [INFO  ] New connection from 127.0.0.1:60037 (active threads: 12)
+[2026-04-23 09:47:30] [INFO  ] REQUEST  127.0.0.1:60037 -> CONNECT play.google.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel opened 127.0.0.1:56739 to www.youtube.com:443
+[2026-04-23 09:47:30] [INFO  ] CONNECT tunnel opened 127.0.0.1:60037 to play.google.com:443
+[2026-04-23 09:47:30] [INFO  ] New connection from 127.0.0.1:52160 (active threads: 13)
+[2026-04-23 09:47:30] [INFO  ] REQUEST  127.0.0.1:52160 -> CONNECT i.ytimg.com:443
+[2026-04-23 09:47:31] [INFO  ] CONNECT tunnel opened 127.0.0.1:52160 to i.ytimg.com:443
+[2026-04-23 09:47:31] [INFO  ] New connection from 127.0.0.1:55438 (active threads: 14)
+[2026-04-23 09:47:31] [INFO  ] REQUEST  127.0.0.1:55438 -> CONNECT googleads.g.doubleclick.net:443
+[2026-04-23 09:47:31] [INFO  ] New connection from 127.0.0.1:50105 (active threads: 15)
+[2026-04-23 09:47:31] [INFO  ] REQUEST  127.0.0.1:50105 -> CONNECT static.doubleclick.net:443
+[2026-04-23 09:47:31] [INFO  ] CONNECT tunnel opened 127.0.0.1:55438 to googleads.g.doubleclick.net:443
+[2026-04-23 09:47:31] [INFO  ] CONNECT tunnel opened 127.0.0.1:50105 to static.doubleclick.net:443
+[2026-04-23 09:47:32] [INFO  ] New connection from 127.0.0.1:64590 (active threads: 16)
+[2026-04-23 09:47:32] [INFO  ] REQUEST  127.0.0.1:64590 -> CONNECT www.google.com:443
+[2026-04-23 09:47:32] [INFO  ] CONNECT tunnel opened 127.0.0.1:64590 to www.google.com:443
+[2026-04-23 09:47:32] [INFO  ] New connection from 127.0.0.1:53389 (active threads: 17)
+[2026-04-23 09:47:32] [INFO  ] REQUEST  127.0.0.1:53389 -> CONNECT news.lau.edu.lb:443
+[2026-04-23 09:47:33] [INFO  ] CONNECT tunnel opened 127.0.0.1:53389 to news.lau.edu.lb:443
+[2026-04-23 09:47:33] [INFO  ] New connection from 127.0.0.1:51253 (active threads: 18)
+[2026-04-23 09:47:33] [INFO  ] REQUEST  127.0.0.1:51253 -> CONNECT jnn-pa.googleapis.com:443
+[2026-04-23 09:47:33] [INFO  ] New connection from 127.0.0.1:56382 (active threads: 19)
+[2026-04-23 09:47:33] [INFO  ] REQUEST  127.0.0.1:56382 -> CONNECT news.lau.edu.lb:443
+[2026-04-23 09:47:33] [INFO  ] CONNECT tunnel opened 127.0.0.1:56382 to news.lau.edu.lb:443
+[2026-04-23 09:47:33] [INFO  ] CONNECT tunnel opened 127.0.0.1:51253 to jnn-pa.googleapis.com:443
+[2026-04-23 09:47:33] [INFO  ] New connection from 127.0.0.1:54271 (active threads: 20)
+[2026-04-23 09:47:33] [INFO  ] REQUEST  127.0.0.1:54271 -> CONNECT ogs.google.com:443
+[2026-04-23 09:47:33] [INFO  ] CONNECT tunnel opened 127.0.0.1:54271 to ogs.google.com:443
+[2026-04-23 09:47:33] [INFO  ] New connection from 127.0.0.1:50439 (active threads: 21)
+[2026-04-23 09:47:33] [INFO  ] New connection from 127.0.0.1:60014 (active threads: 22)
+[2026-04-23 09:47:33] [INFO  ] REQUEST  127.0.0.1:60014 -> CONNECT ssl.gstatic.com:443
+[2026-04-23 09:47:33] [INFO  ] REQUEST  127.0.0.1:50439 -> CONNECT www.gstatic.com:443
+[2026-04-23 09:47:33] [INFO  ] CONNECT tunnel opened 127.0.0.1:60014 to ssl.gstatic.com:443
+[2026-04-23 09:47:33] [INFO  ] CONNECT tunnel opened 127.0.0.1:50439 to www.gstatic.com:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:49301 (active threads: 23)
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:59436 (active threads: 23)
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:62577 (active threads: 23)
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:64810 (active threads: 23)
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:59239 (active threads: 23)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:59239 -> CONNECT toolbox.lau.edu.lb:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:57021 (active threads: 24)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:57021 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:50416 (active threads: 25)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:50416 -> CONNECT cse.google.com:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:51789 (active threads: 26)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:51789 -> CONNECT static.cloudflareinsights.com:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:59239 to toolbox.lau.edu.lb:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:54238 (active threads: 27)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:54238 -> CONNECT www.googletagmanager.com:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:49462 (active threads: 28)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:49462 -> CONNECT www.lau.edu.lb:443
+[2026-04-23 09:47:34] [INFO  ] New connection from 127.0.0.1:58973 (active threads: 29)
+[2026-04-23 09:47:34] [INFO  ] REQUEST  127.0.0.1:58973 -> CONNECT eventscal.lau.edu.lb:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:51789 to static.cloudflareinsights.com:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:57021 to fonts.googleapis.com:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:49462 to www.lau.edu.lb:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:58973 to eventscal.lau.edu.lb:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:54238 to www.googletagmanager.com:443
+[2026-04-23 09:47:34] [INFO  ] CONNECT tunnel opened 127.0.0.1:50416 to cse.google.com:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:53816 (active threads: 30)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:53816 -> CONNECT use.typekit.net:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:59904 (active threads: 31)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:59904 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:59904 to fonts.gstatic.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:53816 to use.typekit.net:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:59377 (active threads: 32)
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:51458 (active threads: 32)
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:54730 (active threads: 32)
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:63554 (active threads: 32)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:63554 -> CONNECT www.google-analytics.com:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:49705 (active threads: 33)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:49705 -> CONNECT p.typekit.net:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:63554 to www.google-analytics.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:49705 to p.typekit.net:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:57857 (active threads: 34)
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:54385 (active threads: 35)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:57857 -> CONNECT www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:54385 -> CONNECT www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:50956 (active threads: 36)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:50956 -> CONNECT www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:57857 to www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:54385 to www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:50956 to www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel closed 127.0.0.1:54385 to www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel closed 127.0.0.1:50956 to www.google.com:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:60031 (active threads: 35)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:60031 -> CONNECT www.adsensecustomsearchads.com:443
+[2026-04-23 09:47:35] [INFO  ] CONNECT tunnel opened 127.0.0.1:60031 to www.adsensecustomsearchads.com:443
+[2026-04-23 09:47:35] [INFO  ] New connection from 127.0.0.1:56807 (active threads: 36)
+[2026-04-23 09:47:35] [INFO  ] REQUEST  127.0.0.1:56807 -> CONNECT clients1.google.com:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:56807 to clients1.google.com:443
+[2026-04-23 09:47:36] [INFO  ] New connection from 127.0.0.1:55802 (active threads: 37)
+[2026-04-23 09:47:36] [INFO  ] REQUEST  127.0.0.1:55802 -> CONNECT content-autofill.googleapis.com:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:55802 to content-autofill.googleapis.com:443
+[2026-04-23 09:47:36] [INFO  ] New connection from 127.0.0.1:52350 (active threads: 38)
+[2026-04-23 09:47:36] [INFO  ] REQUEST  127.0.0.1:52350 -> CONNECT syndicatedsearch.goog:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:52350 to syndicatedsearch.goog:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel closed 127.0.0.1:52160 to i.ytimg.com:443
+[2026-04-23 09:47:36] [INFO  ] New connection from 127.0.0.1:61136 (active threads: 39)
+[2026-04-23 09:47:36] [INFO  ] REQUEST  127.0.0.1:61136 -> CONNECT ep1.adtrafficquality.google:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:61136 to ep1.adtrafficquality.google:443
+[2026-04-23 09:47:36] [INFO  ] New connection from 127.0.0.1:61139 (active threads: 39)
+[2026-04-23 09:47:36] [INFO  ] REQUEST  127.0.0.1:61139 -> GET http://o.pki.goog/wr2/MFEwTzBNMEswSTAJBgUrDgMCGgUABBRTQtSEi8EX%2BbYUTXd8%2ByMxD3s1zQQU3hse7XkV1D43JMMhu%2Bw0OW1CsjACEHgZa2Sq5eQDEPF5%2Fy4o4CE%3D
+[2026-04-23 09:47:36] [CACHE ] MISS http://o.pki.goog/wr2/MFEwTzBNMEswSTAJBgUrDgMCGgUABBRTQtSEi8EX%2BbYUTXd8%2ByMxD3s1zQQU3hse7XkV1D43JMMhu%2Bw0OW1CsjACEHgZa2Sq5eQDEPF5%2Fy4o4CE%3D
+[2026-04-23 09:47:36] [INFO  ] FORWARD  -> http://o.pki.goog/wr2/MFEwTzBNMEswSTAJBgUrDgMCGgUABBRTQtSEi8EX%2BbYUTXd8%2ByMxD3s1zQQU3hse7XkV1D43JMMhu%2Bw0OW1CsjACEHgZa2Sq5eQDEPF5%2Fy4o4CE%3D
+[2026-04-23 09:47:36] [INFO  ] RESPONSE <- 127.0.0.1:61139 status=HTTP/1.1 200 OK
+[2026-04-23 09:47:36] [INFO  ] SENT     -> 127.0.0.1:61139
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel closed 127.0.0.1:56382 to news.lau.edu.lb:443
+[2026-04-23 09:47:36] [INFO  ] New connection from 127.0.0.1:55914 (active threads: 39)
+[2026-04-23 09:47:36] [INFO  ] REQUEST  127.0.0.1:55914 -> CONNECT ep2.adtrafficquality.google:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:55914 to ep2.adtrafficquality.google:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel closed 127.0.0.1:60014 to ssl.gstatic.com:443
+[2026-04-23 09:47:36] [INFO  ] New connection from 127.0.0.1:64301 (active threads: 38)
+[2026-04-23 09:47:36] [INFO  ] REQUEST  127.0.0.1:64301 -> CONNECT ep2.adtrafficquality.google:443
+[2026-04-23 09:47:36] [INFO  ] CONNECT tunnel opened 127.0.0.1:64301 to ep2.adtrafficquality.google:443
+[2026-04-23 09:47:37] [INFO  ] CONNECT tunnel closed 127.0.0.1:52350 to syndicatedsearch.goog:443
+[2026-04-23 09:47:37] [INFO  ] New connection from 127.0.0.1:60283 (active threads: 39)
+[2026-04-23 09:47:37] [INFO  ] REQUEST  127.0.0.1:60283 -> CONNECT pagead2.googlesyndication.com:443
+[2026-04-23 09:47:37] [INFO  ] CONNECT tunnel opened 127.0.0.1:60283 to pagead2.googlesyndication.com:443
+[2026-04-23 09:47:39] [INFO  ] CONNECT tunnel closed 127.0.0.1:60031 to www.adsensecustomsearchads.com:443
+[2026-04-23 09:47:39] [INFO  ] New connection from 127.0.0.1:57580 (active threads: 39)
+[2026-04-23 09:47:39] [INFO  ] REQUEST  127.0.0.1:57580 -> CONNECT ep1.adtrafficquality.google:443
+[2026-04-23 09:47:39] [INFO  ] CONNECT tunnel opened 127.0.0.1:57580 to ep1.adtrafficquality.google:443
+[2026-04-23 09:47:44] [INFO  ] New connection from 127.0.0.1:61040 (active threads: 39)
+[2026-04-23 09:47:44] [INFO  ] REQUEST  127.0.0.1:61040 -> GET http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:47:44] [CACHE ] MISS http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:47:44] [INFO  ] FORWARD  -> http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/5c01970c-498a-4d87-bbc6-8749801d0b72?P1=1777522372&P2=404&P3=2&P4=aWl79hNYDx6hw0PllShCa%2bu5z%2fyz2yPf7uDGT8hbjRGMT9B3UZbmC9RAQaYGTk3hxg5nqBhjgPNno%2fQxdT8aKg%3d%3d
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:50439 to www.gstatic.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:50105 to static.doubleclick.net:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:51789 to static.cloudflareinsights.com:443
+[2026-04-23 09:47:49] [INFO  ] New connection from 127.0.0.1:55719 (active threads: 40)
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:56762 to www.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:49705 to p.typekit.net:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:55438 to googleads.g.doubleclick.net:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:53816 to use.typekit.net:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:59239 to toolbox.lau.edu.lb:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:51253 to jnn-pa.googleapis.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:58973 to eventscal.lau.edu.lb:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:58746 to www.youtube.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:60037 to play.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:56739 to www.youtube.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:57857 to www.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:57021 to fonts.googleapis.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:50416 to cse.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:63554 to www.google-analytics.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:54238 to www.googletagmanager.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:51158 to play.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:55802 to content-autofill.googleapis.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:59904 to fonts.gstatic.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:57580 to ep1.adtrafficquality.google:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:53389 to news.lau.edu.lb:443
+[2026-04-23 09:47:49] [INFO  ] REQUEST  127.0.0.1:55719 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:60283 to pagead2.googlesyndication.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:64301 to ep2.adtrafficquality.google:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:49462 to www.lau.edu.lb:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:56807 to clients1.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:55914 to ep2.adtrafficquality.google:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:54271 to ogs.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:61136 to ep1.adtrafficquality.google:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:57696 to accounts.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel closed 127.0.0.1:64590 to www.google.com:443
+[2026-04-23 09:47:49] [INFO  ] CONNECT tunnel opened 127.0.0.1:55719 to beacons.gcp.gvt2.com:443
+[2026-04-23 09:47:52] [INFO  ] New connection from 127.0.0.1:64200 (active threads: 9)
+[2026-04-23 09:47:52] [INFO  ] REQUEST  127.0.0.1:64200 -> CONNECT www.google.com:443
+[2026-04-23 09:47:52] [INFO  ] New connection from 127.0.0.1:51865 (active threads: 10)
+[2026-04-23 09:47:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:64200 to www.google.com:443
+[2026-04-23 09:47:52] [INFO  ] REQUEST  127.0.0.1:51865 -> CONNECT e2c20.gcp.gvt2.com:443
+[2026-04-23 09:47:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:51865 to e2c20.gcp.gvt2.com:443
+[2026-04-23 09:47:54] [INFO  ] RESPONSE <- 127.0.0.1:61040 status=HTTP/1.1 206 Partial Content
+[2026-04-23 09:47:54] [INFO  ] SENT     -> 127.0.0.1:61040
+[2026-04-23 09:47:57] [INFO  ] New connection from 127.0.0.1:51636 (active threads: 10)
+[2026-04-23 09:47:57] [INFO  ] REQUEST  127.0.0.1:51636 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 09:47:57] [INFO  ] CONNECT tunnel opened 127.0.0.1:51636 to fonts.gstatic.com:443
+[2026-04-23 09:48:02] [INFO  ] CONNECT tunnel closed 127.0.0.1:64200 to www.google.com:443
+[2026-04-23 09:48:02] [ADMIN ] Cache cleared via admin panel
+[2026-04-23 09:48:04] [INFO  ] New connection from 127.0.0.1:55596 (active threads: 10)
+[2026-04-23 09:48:04] [INFO  ] REQUEST  127.0.0.1:55596 -> CONNECT www.google.com:443
+[2026-04-23 09:48:04] [INFO  ] New connection from 127.0.0.1:57736 (active threads: 11)
+[2026-04-23 09:48:04] [INFO  ] REQUEST  127.0.0.1:57736 -> CONNECT claude.ai:443
+[2026-04-23 09:48:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:57736 to claude.ai:443
+[2026-04-23 09:48:04] [INFO  ] CONNECT tunnel opened 127.0.0.1:55596 to www.google.com:443
+[2026-04-23 09:48:06] [INFO  ] New connection from 127.0.0.1:63148 (active threads: 12)
+[2026-04-23 09:48:06] [INFO  ] REQUEST  127.0.0.1:63148 -> CONNECT browser-intake-us5-datadoghq.com:443
+[2026-04-23 09:48:06] [INFO  ] CONNECT tunnel opened 127.0.0.1:63148 to browser-intake-us5-datadoghq.com:443
+[2026-04-23 10:03:50] [INFO  ] Cache initialised (TTL=60s, max=100 entries)
+[2026-04-23 10:03:51] [INFO  ] Admin panel started on http://127.0.0.1:8080
+[2026-04-23 10:03:51] [INFO  ] =======================================================
+[2026-04-23 10:03:51] [INFO  ] Proxy server listening on port 8888
+[2026-04-23 10:03:51] [INFO  ] Set your browser proxy to:  127.0.0.1:8888
+[2026-04-23 10:03:51] [INFO  ] Admin panel:                http://127.0.0.1:8080
+[2026-04-23 10:03:51] [INFO  ] Press Ctrl+C to stop.
+[2026-04-23 10:03:51] [INFO  ] =======================================================
+[2026-04-23 10:04:07] [INFO  ] New connection from 127.0.0.1:58903 (active threads: 2)
+[2026-04-23 10:04:07] [INFO  ] REQUEST  127.0.0.1:58903 -> CONNECT self.events.data.microsoft.com:443
+[2026-04-23 10:04:07] [INFO  ] CONNECT tunnel opened 127.0.0.1:58903 to self.events.data.microsoft.com:443
+[2026-04-23 10:04:08] [INFO  ] CONNECT tunnel closed 127.0.0.1:58903 to self.events.data.microsoft.com:443
+[2026-04-23 10:04:09] [INFO  ] New connection from 127.0.0.1:58905 (active threads: 2)
+[2026-04-23 10:04:09] [INFO  ] REQUEST  127.0.0.1:58905 -> CONNECT substrate.office.com:443
+[2026-04-23 10:04:09] [INFO  ] CONNECT tunnel opened 127.0.0.1:58905 to substrate.office.com:443
+[2026-04-23 10:04:09] [INFO  ] New connection from 127.0.0.1:64265 (active threads: 3)
+[2026-04-23 10:04:09] [INFO  ] REQUEST  127.0.0.1:64265 -> CONNECT mobile.events.data.microsoft.com:443
+[2026-04-23 10:04:10] [INFO  ] CONNECT tunnel opened 127.0.0.1:64265 to mobile.events.data.microsoft.com:443
+[2026-04-23 10:04:15] [INFO  ] New connection from 127.0.0.1:52660 (active threads: 4)
+[2026-04-23 10:04:15] [INFO  ] REQUEST  127.0.0.1:52660 -> CONNECT www.google.com:443
+[2026-04-23 10:04:15] [INFO  ] CONNECT tunnel opened 127.0.0.1:52660 to www.google.com:443
+[2026-04-23 10:04:17] [INFO  ] New connection from 127.0.0.1:54853 (active threads: 5)
+[2026-04-23 10:04:17] [INFO  ] REQUEST  127.0.0.1:54853 -> CONNECT www.google.com:443
+[2026-04-23 10:04:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:54853 to www.google.com:443
+[2026-04-23 10:04:17] [INFO  ] New connection from 127.0.0.1:51082 (active threads: 6)
+[2026-04-23 10:04:17] [INFO  ] REQUEST  127.0.0.1:51082 -> CONNECT lh3.google.com:443
+[2026-04-23 10:04:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:51082 to lh3.google.com:443
+[2026-04-23 10:04:17] [INFO  ] New connection from 127.0.0.1:55535 (active threads: 7)
+[2026-04-23 10:04:17] [INFO  ] REQUEST  127.0.0.1:55535 -> CONNECT ogads-pa.clients6.google.com:443
+[2026-04-23 10:04:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:55535 to ogads-pa.clients6.google.com:443
+[2026-04-23 10:04:17] [INFO  ] New connection from 127.0.0.1:64311 (active threads: 8)
+[2026-04-23 10:04:17] [INFO  ] REQUEST  127.0.0.1:64311 -> CONNECT lh3.googleusercontent.com:443
+[2026-04-23 10:04:17] [INFO  ] CONNECT tunnel opened 127.0.0.1:64311 to lh3.googleusercontent.com:443
+[2026-04-23 10:04:18] [INFO  ] New connection from 127.0.0.1:61639 (active threads: 9)
+[2026-04-23 10:04:18] [INFO  ] REQUEST  127.0.0.1:61639 -> CONNECT www.google-analytics.com:443
+[2026-04-23 10:04:18] [INFO  ] New connection from 127.0.0.1:53953 (active threads: 10)
+[2026-04-23 10:04:18] [INFO  ] REQUEST  127.0.0.1:53953 -> CONNECT www.google-analytics.com:443
+[2026-04-23 10:04:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:61639 to www.google-analytics.com:443
+[2026-04-23 10:04:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:53953 to www.google-analytics.com:443
+[2026-04-23 10:04:18] [INFO  ] CONNECT tunnel closed 127.0.0.1:53953 to www.google-analytics.com:443
+[2026-04-23 10:04:18] [INFO  ] New connection from 127.0.0.1:53961 (active threads: 10)
+[2026-04-23 10:04:18] [INFO  ] REQUEST  127.0.0.1:53961 -> CONNECT play.google.com:443
+[2026-04-23 10:04:18] [INFO  ] CONNECT tunnel opened 127.0.0.1:53961 to play.google.com:443
+[2026-04-23 10:04:21] [INFO  ] New connection from 127.0.0.1:65369 (active threads: 11)
+[2026-04-23 10:04:21] [INFO  ] REQUEST  127.0.0.1:65369 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 10:04:22] [INFO  ] CONNECT tunnel opened 127.0.0.1:65369 to fonts.gstatic.com:443
+[2026-04-23 10:04:39] [INFO  ] New connection from 127.0.0.1:62679 (active threads: 12)
+[2026-04-23 10:04:39] [INFO  ] REQUEST  127.0.0.1:62679 -> CONNECT disc501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 10:04:39] [INFO  ] CONNECT tunnel opened 127.0.0.1:62679 to disc501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 10:04:47] [INFO  ] CONNECT tunnel closed 127.0.0.1:62679 to disc501.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 10:04:47] [INFO  ] New connection from 127.0.0.1:61488 (active threads: 12)
+[2026-04-23 10:04:47] [INFO  ] REQUEST  127.0.0.1:61488 -> CONNECT geover.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 10:04:47] [INFO  ] CONNECT tunnel opened 127.0.0.1:61488 to geover.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 10:04:50] [ADMIN ] Blacklisted url: haigazian.edu.lb
+[2026-04-23 10:04:52] [INFO  ] New connection from 127.0.0.1:51685 (active threads: 13)
+[2026-04-23 10:04:52] [INFO  ] REQUEST  127.0.0.1:51685 -> CONNECT encrypted-tbn0.gstatic.com:443
+[2026-04-23 10:04:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:51685 to encrypted-tbn0.gstatic.com:443
+[2026-04-23 10:04:52] [INFO  ] New connection from 127.0.0.1:54516 (active threads: 14)
+[2026-04-23 10:04:52] [INFO  ] REQUEST  127.0.0.1:54516 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 10:04:52] [INFO  ] New connection from 127.0.0.1:49391 (active threads: 15)
+[2026-04-23 10:04:52] [INFO  ] REQUEST  127.0.0.1:49391 -> CONNECT fonts.googleapis.com:443
+[2026-04-23 10:04:52] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 10:04:52] [INFO  ] New connection from 127.0.0.1:57314 (active threads: 16)
+[2026-04-23 10:04:52] [INFO  ] REQUEST  127.0.0.1:57314 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 10:04:52] [INFO  ] New connection from 127.0.0.1:56311 (active threads: 16)
+[2026-04-23 10:04:52] [INFO  ] REQUEST  127.0.0.1:56311 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 10:04:52] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 10:04:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:49391 to fonts.googleapis.com:443
+[2026-04-23 10:04:52] [INFO  ] CONNECT tunnel opened 127.0.0.1:57314 to fonts.gstatic.com:443
+[2026-04-23 10:04:53] [INFO  ] New connection from 127.0.0.1:50567 (active threads: 16)
+[2026-04-23 10:04:53] [INFO  ] REQUEST  127.0.0.1:50567 -> CONNECT b1.nel.goog:443
+[2026-04-23 10:04:53] [INFO  ] CONNECT tunnel opened 127.0.0.1:50567 to b1.nel.goog:443
+[2026-04-23 10:04:54] [INFO  ] New connection from 127.0.0.1:63895 (active threads: 17)
+[2026-04-23 10:04:54] [INFO  ] REQUEST  127.0.0.1:63895 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 10:04:54] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 10:04:54] [INFO  ] New connection from 127.0.0.1:61086 (active threads: 17)
+[2026-04-23 10:04:54] [INFO  ] REQUEST  127.0.0.1:61086 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 10:04:54] [BLOCK ] DENIED 127.0.0.1 -- Host 'haigazian.edu.lb' is blacklisted
+[2026-04-23 10:04:55] [INFO  ] CONNECT tunnel closed 127.0.0.1:61488 to geover.prod.do.dsp.mp.microsoft.com:443
+[2026-04-23 10:04:57] [ADMIN ] Un-blacklisted url: haigazian.edu.lb
+[2026-04-23 10:04:57] [INFO  ] New connection from 127.0.0.1:60610 (active threads: 16)
+[2026-04-23 10:04:57] [INFO  ] New connection from 127.0.0.1:55357 (active threads: 17)
+[2026-04-23 10:04:57] [INFO  ] REQUEST  127.0.0.1:60610 -> CONNECT accounts.google.com:443
+[2026-04-23 10:04:57] [INFO  ] REQUEST  127.0.0.1:55357 -> CONNECT beacons.gcp.gvt2.com:443
+[2026-04-23 10:04:57] [INFO  ] CONNECT tunnel opened 127.0.0.1:55357 to beacons.gcp.gvt2.com:443
+[2026-04-23 10:04:57] [INFO  ] CONNECT tunnel opened 127.0.0.1:60610 to accounts.google.com:443
+[2026-04-23 10:05:01] [INFO  ] New connection from 127.0.0.1:52446 (active threads: 18)
+[2026-04-23 10:05:01] [INFO  ] REQUEST  127.0.0.1:52446 -> CONNECT www.haigazian.edu.lb:443
+[2026-04-23 10:05:01] [INFO  ] CONNECT tunnel opened 127.0.0.1:52446 to www.haigazian.edu.lb:443
+[2026-04-23 10:05:02] [INFO  ] New connection from 127.0.0.1:58488 (active threads: 19)
+[2026-04-23 10:05:02] [INFO  ] REQUEST  127.0.0.1:58488 -> CONNECT fonts.gstatic.com:443
+[2026-04-23 10:05:02] [INFO  ] CONNECT tunnel opened 127.0.0.1:58488 to fonts.gstatic.com:443
+[2026-04-23 10:05:02] [INFO  ] New connection from 127.0.0.1:56724 (active threads: 20)
+[2026-04-23 10:05:02] [INFO  ] REQUEST  127.0.0.1:56724 -> CONNECT www.google.com:443
+[2026-04-23 10:05:02] [INFO  ] CONNECT tunnel opened 127.0.0.1:56724 to www.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:51685 to encrypted-tbn0.gstatic.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:52660 to www.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:54853 to www.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:64311 to lh3.googleusercontent.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:55535 to ogads-pa.clients6.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:61639 to www.google-analytics.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:53961 to play.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:49391 to fonts.googleapis.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:52446 to www.haigazian.edu.lb:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:65369 to fonts.gstatic.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:58488 to fonts.gstatic.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:57314 to fonts.gstatic.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:51082 to lh3.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:56724 to www.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:60610 to accounts.google.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:55357 to beacons.gcp.gvt2.com:443
+[2026-04-23 10:05:22] [INFO  ] CONNECT tunnel closed 127.0.0.1:50567 to b1.nel.goog:443

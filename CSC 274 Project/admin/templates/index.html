@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proxy Admin Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+  :root {
+    --sidebar-bg: #0d0f1a;
+    --sidebar-width: 240px;
+    --accent: #4f8ef7;
+    --accent-glow: rgba(79,142,247,0.18);
+    --accent2: #7c3aed;
+    --danger: #f43f5e;
+    --success: #22c55e;
+    --warn: #f59e0b;
+    --surface: #ffffff;
+    --surface2: #f6f8ff;
+    --border: #e4e8f5;
+    --text: #111827;
+    --muted: #6b7280;
+    --font-display: 'Space Mono', monospace;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  *, *::before, *::after { 
+    box-sizing: border-box; 
+    margin: 0; padding: 0; 
+}
+
+  body {
+    font-family: var(--font-body);
+    background: var(--surface2);
+    color: var(--text);
+    font-size: 14px;
+    min-height: 100vh;
+  }
+
+  /* ── Sidebar ── */
+  .sidebar {
+    position: fixed;
+    top: 0; left: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    background: var(--sidebar-bg);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    z-index: 100;
+    border-right: 1px solid rgba(255,255,255,0.04);
+  }
+
+  .sidebar-brand {
+    padding: 1.4rem 1.5rem 1.2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .sidebar-brand .brand-icon {
+    width: 32px; height: 32px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+  }
+  .sidebar-brand .brand-name {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+  }
+  .sidebar-brand .brand-sub {
+    font-size: 0.65rem;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .sidebar-nav {
+    flex: 1;
+    padding: 1rem 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .nav-label {
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.2);
+    padding: 0.75rem 0.75rem 0.35rem;
+  }
+
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.6rem 0.85rem;
+    border-radius: 10px;
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    position: relative;
+    border: none; background: none; width: 100%; text-align: left;
+  }
+  .sidebar-link i { font-size: 1rem; width: 20px; }
+  .sidebar-link:hover {
+    color: rgba(255,255,255,0.85);
+    background: rgba(255,255,255,0.05);
+  }
+  .sidebar-link.active {
+    color: #fff;
+    background: linear-gradient(135deg, rgba(79,142,247,0.22), rgba(124,58,237,0.14));
+    border: 1px solid rgba(79,142,247,0.25);
+  }
+  .sidebar-link.active i { 
+    color: var(--accent); 
+}
+
+  .sidebar-footer {
+    padding: 1rem 0.75rem;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .sidebar-link.logout { 
+    color: rgba(244,63,94,0.7); 
+}
+  .sidebar-link.logout:hover { 
+    color: var(--danger); 
+    background: rgba(244,63,94,0.08); 
+}
+
+  /* ── Main ── */
+  .main {
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── Topbar ── */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(246,248,255,0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .topbar-section-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(34,197,94,0.1);
+    color: #16a34a;
+    border: 1px solid rgba(34,197,94,0.25);
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .live-badge .dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--success);
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .last-updated {
+    font-size: 11px;
+    color: var(--muted);
+    font-family: var(--font-display);
+  }
+
+  /* ── Content ── */
+  .content {
+    padding: 1.75rem 2rem;
+    flex: 1;
+  }
+
+  /* ── Section visibility ── */
+  .section { 
+    display: none; 
+}
+
+  .section.visible { 
+    display: block; 
+    animation: fadeIn 0.2s ease; 
+}
+  @keyframes fadeIn { 
+    from { 
+        opacity:0; 
+        transform: translateY(6px); 
+    } 
+    to { 
+        opacity:1; 
+        transform:translateY(0); 
+    } 
+}
+
+  /* ── Stat cards ── */
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.1rem 1.25rem;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .stat-card:hover {
+    box-shadow: 0 6px 24px rgba(79,142,247,0.1);
+    transform: translateY(-2px);
+  }
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .stat-card:hover::before { 
+    opacity: 1; 
+}
+
+  .stat-icon {
+    width: 34px; height: 34px;
+    border-radius: 9px;
+    background: var(--accent-glow);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    color: var(--accent);
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .stat-value {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1;
+  }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .card-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+  }
+  .card-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .card-title i { 
+    font-size: 0.9rem; 
+    color: var(--accent); 
+}
+
+  /* ── Tables ── */
+  .table-wrapper { 
+    overflow-x: auto; 
+    border-radius: 10px; 
+}
+  table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    font-size: 13px; 
+}
+  thead tr { 
+    border-bottom: 1px solid var(--border); 
+}
+
+  th {
+    text-align: left;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.65rem 0.9rem;
+    border-bottom: 1px solid var(--surface2);
+    color: #374151;
+    vertical-align: middle;
+  }
+  tr:last-child td { 
+    border-bottom: none; 
+}
+  tbody tr { 
+    transition: background 0.12s; 
+}
+  tbody tr:hover td { 
+    background: #f0f5ff; 
+}
+  .empty { 
+    color: var(--muted); 
+    font-style: italic; 
+    text-align: center; 
+    padding: 2rem; 
+}
+
+  /* ── Log box ── */
+  #log-box, #overview-log-box {
+    background: #0d0f1a;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    font-family: var(--font-display);
+    font-size: 11.5px;
+    line-height: 1.75;
+    overflow-y: auto;
+  }
+  #log-box { 
+    height: 400px; 
+}
+  #overview-log-box { 
+    max-height: 240px; 
+}
+  #log-box::-webkit-scrollbar,
+  #overview-log-box::-webkit-scrollbar { 
+    width: 5px; 
+}
+  #log-box::-webkit-scrollbar-track,
+  #overview-log-box::-webkit-scrollbar-track { 
+    background: transparent; 
+}
+  #log-box::-webkit-scrollbar-thumb,
+  #overview-log-box::-webkit-scrollbar-thumb { 
+    background: #2d3a6e; 
+    border-radius: 3px; 
+}
+
+  .log-INFO  { 
+    color: #8b9dc8; 
+}
+  .log-CACHE { 
+    color: #86efac; 
+}
+  .log-BLOCK { 
+    color: #fb7185; 
+}
+  .log-ERROR { 
+    color: #fdba74; 
+}
+  .log-ADMIN { 
+    color: #67e8f9; 
+}
+  .log-WARN  { 
+    color: #fcd34d; 
+}
+
+  /* ── Buttons ── */
+  .btn-sm-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn-primary-custom {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(79,142,247,0.3);
+  }
+  .btn-primary-custom:hover {
+    box-shadow: 0 4px 14px rgba(79,142,247,0.45);
+    transform: translateY(-1px);
+  }
+  .btn-danger-custom {
+    background: rgba(244,63,94,0.08);
+    color: var(--danger);
+    border: 1px solid rgba(244,63,94,0.2);
+  }
+  .btn-danger-custom:hover {
+    background: rgba(244,63,94,0.14);
+  }
+  .btn-ghost {
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-ghost:hover { background: 
+    var(--border); 
+}
+
+  /* ── Form controls ── */
+  .form-control-custom {
+    flex: 1;
+    min-width: 180px;
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 13px;
+    font-family: var(--font-body);
+    background: var(--surface);
+    color: var(--text);
+    transition: border-color 0.15s, box-shadow 0.15s;
+    outline: none;
+  }
+  .form-control-custom:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+  }
+  .form-row { 
+    display: flex; 
+    gap: 0.6rem; align-items: 
+    center; flex-wrap: 
+    wrap; 
+}
+
+  /* ── Badges ── */
+  .badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .badge-url { 
+    background: #dbeafe; 
+    color: #1d4ed8; 
+}
+  .badge-ip  { 
+    background: #fef3c7; 
+    color: #92400e; 
+}
+
+  /* ── Page heading ── */
+  .page-heading {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .page-heading i { 
+    color: var(--accent); 
+}
+
+  /* ── Log filter bar ── */
+  .log-controls {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+  .autoscroll-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--muted);
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  .autoscroll-label input { 
+    accent-color: var(--accent); 
+}
+
+  /* ── Status dot ── */
+  .status-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--success);
+    box-shadow: 0 0 0 3px rgba(34,197,94,0.2);
+    display: inline-block;
+    animation: pulse 1.5s infinite;
+  }
+  
+</style>
+</head>
+<body>
+<!-- ========== Sidebar ========== -->
+<nav class="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-icon">🛡</div>
+    <div>
+      <div class="brand-name">Proxy Admin</div>
+      <div class="brand-sub">Control Panel</div>
+    </div>
+  </div>
+
+  <div class="sidebar-nav">
+    <div class="nav-label">Navigation</div>
+    <button class="sidebar-link active" onclick="showSection('overview')">
+      <i class="bi bi-grid-1x2"></i> Overview
+    </button>
+    <button class="sidebar-link" onclick="showSection('cache')">
+      <i class="bi bi-lightning-charge"></i> Cache
+    </button>
+    <button class="sidebar-link" onclick="showSection('logs')">
+      <i class="bi bi-terminal"></i> Live Logs
+    </button>
+    <button class="sidebar-link" onclick="showSection('blacklist')">
+      <i class="bi bi-shield-x"></i> Blacklist
+    </button>
+  </div>
+
+  <div class="sidebar-footer">
+    <a class="sidebar-link logout" href="/logout">
+      <i class="bi bi-box-arrow-left"></i> Sign out
+    </a>
+  </div>
+</nav>
+
+<!-- ========== Main ========== -->
+<main class="main">
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <span class="status-dot"></span>
+      <span class="topbar-section-name" id="topbar-section">Overview</span>
+    </div>
+    <div class="topbar-right">
+      <div class="live-badge"><div class="dot"></div> Live</div>
+      <span class="last-updated" id="last-updated">—</span>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- ======== Overview ======== -->
+    <div id="section-overview" class="section visible">
+
+      <div class="stat-grid" id="stat-grid">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-database"></i></div>
+          <div class="stat-label">Cache Entries</div>
+          <div class="stat-value" id="s-cache">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-bar-chart-line"></i></div>
+          <div class="stat-label">Cache Max</div>
+          <div class="stat-value" id="s-max">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-clock"></i></div>
+          <div class="stat-label">Cache TTL (s)</div>
+          <div class="stat-value" id="s-ttl">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-link-45deg"></i></div>
+          <div class="stat-label">Blocked URLs</div>
+          <div class="stat-value" id="s-burls">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-slash-circle"></i></div>
+          <div class="stat-label">Blocked IPs</div>
+          <div class="stat-value" id="s-bips">—</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-hdd-network"></i></div>
+          <div class="stat-label">Proxy Port</div>
+          <div class="stat-value" id="s-port">—</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><i class="bi bi-terminal"></i> Recent Log Entries</div>
+        <div id="overview-log-box"></div>
+      </div>
+
+    </div>
+
+    <!-- ======== Cache ======== -->
+    <div id="section-cache" class="section">
+      <div class="page-heading"><i class="bi bi-lightning-charge"></i> Cache</div>
+      <div class="card">
+        <div class="card-header-row">
+          <div class="card-title"><i class="bi bi-list-ul"></i> Cached Entries &nbsp;<span id="cache-count" style="font-size:12px;color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0"></span></div>
+          <button class="btn-sm-action btn-danger-custom" onclick="clearCache()">
+            <i class="bi bi-trash3"></i> Clear All
+          </button>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr>
+              <th>URL</th><th>Size</th><th>TTL Left</th><th>Expires</th>
+            </tr></thead>
+            <tbody id="cache-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======== Logs ======== -->
+    <div id="section-logs" class="section">
+      <div class="page-heading"><i class="bi bi-terminal"></i> Live Logs</div>
+      <div class="card" style="padding:1rem 1.25rem">
+        <div class="log-controls">
+          <input class="form-control-custom" type="text" id="log-filter"
+            placeholder="Filter logs…" oninput="renderLogs()">
+          <button class="btn-sm-action btn-ghost" onclick="fetchLogs()">
+            <i class="bi bi-arrow-clockwise"></i> Refresh
+          </button>
+          <label class="autoscroll-label">
+            <input type="checkbox" id="autoscroll" checked> Auto-scroll
+          </label>
+        </div>
+        <div id="log-box"></div>
+      </div>
+    </div>
+
+    <!-- ======== Blacklist ======== -->
+    <div id="section-blacklist" class="section">
+      <div class="page-heading"><i class="bi bi-shield-x"></i> Blacklist</div>
+
+      <div class="card">
+        <div class="card-title"><i class="bi bi-plus-circle"></i> Add Entry</div>
+        <div class="form-row" style="margin-top:0.75rem">
+          <input class="form-control-custom" type="text" id="bl-value" placeholder="hostname or IP address">
+          <select class="form-control-custom" id="bl-kind" style="min-width:0;flex:0 0 160px">
+            <option value="url">URL (hostname)</option>
+            <option value="ip">IP address</option>
+          </select>
+          <button class="btn-sm-action btn-primary-custom" onclick="addBlacklist()">
+            <i class="bi bi-shield-plus"></i> Block
+          </button>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card" style="margin-bottom:0;height:100%">
+            <div class="card-title"><i class="bi bi-link-45deg"></i> Blocked URLs</div>
+            <div class="table-wrapper" style="margin-top:0.75rem">
+              <table>
+                <thead><tr><th>Hostname</th><th></th></tr></thead>
+                <tbody id="bl-url-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card" style="margin-bottom:0;height:100%">
+            <div class="card-title"><i class="bi bi-slash-circle"></i> Blocked IPs</div>
+            <div class="table-wrapper" style="margin-top:0.75rem">
+              <table>
+                <thead><tr><th>IP Address</th><th></th></tr></thead>
+                <tbody id="bl-ip-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div><!-- /content -->
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+let _logs = [];
+
+// ── Navigation ──
+function showSection(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('visible'));
+  document.querySelectorAll('.sidebar-link').forEach(a => a.classList.remove('active'));
+
+  document.getElementById('section-' + name).classList.add('visible');
+  document.querySelectorAll('.sidebar-link').forEach(a => {
+    const label = a.textContent.trim().toLowerCase();
+    if (label === name || (name === 'overview' && label === 'overview') ||
+        (name === 'logs' && label === 'live logs') ||
+        (name === 'blacklist' && label === 'blacklist') ||
+        (name === 'cache' && label === 'cache')) {
+      a.classList.add('active');
+    }
+  });
+
+  document.getElementById('topbar-section').textContent =
+    { overview: 'Overview', cache: 'Cache', logs: 'Live Logs', blacklist: 'Blacklist' }[name] || name;
+
+  if (name === 'cache')     fetchCache();
+  if (name === 'logs')      fetchLogs();
+  if (name === 'blacklist') fetchBlacklist();
+}
+
+// ── Overview ──
+async function fetchStats() {
+  try {
+    const r = await fetch('/api/stats');
+    const d = await r.json();
+    document.getElementById('s-cache').textContent  = d.cache_entries;
+    document.getElementById('s-max').textContent    = d.cache_max;
+    document.getElementById('s-ttl').textContent    = d.cache_ttl;
+    document.getElementById('s-burls').textContent  = d.blacklist_urls;
+    document.getElementById('s-bips').textContent   = d.blacklist_ips;
+    document.getElementById('s-port').textContent   = d.proxy_port;
+    document.getElementById('last-updated').textContent = new Date().toLocaleTimeString();
+  } catch(e) {}
+}
+
+async function fetchOverviewLogs() {
+  try {
+    const r = await fetch('/api/logs');
+    const d = await r.json();
+    const last10 = d.lines.slice(-10);
+    const box = document.getElementById('overview-log-box');
+    box.innerHTML = last10.map(l => {
+      let cls = 'log-INFO';
+      if (l.includes('[CACHE')) cls = 'log-CACHE';
+      else if (l.includes('[BLOCK')) cls = 'log-BLOCK';
+      else if (l.includes('[ERROR')) cls = 'log-ERROR';
+      else if (l.includes('[ADMIN')) cls = 'log-ADMIN';
+      else if (l.includes('[WARN ')) cls = 'log-WARN';
+      return `<div class="${cls}">${escapeHtml(l)}</div>`;
+    }).join('');
+  } catch(e) {}
+}
+
+// ── Cache ──
+async function fetchCache() {
+  try {
+    const r = await fetch('/api/cache');
+    const d = await r.json();
+    const tbody = document.getElementById('cache-tbody');
+    document.getElementById('cache-count').textContent = `${d.entries.length} entries`;
+
+    if (!d.entries.length) {
+      tbody.innerHTML = '<tr><td class="empty" colspan="4">Cache is empty</td></tr>';
+      return;
+    }
+    tbody.innerHTML = d.entries.map(e => `
+      <tr>
+        <td style="max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+            title="${escapeHtml(e.url)}">${escapeHtml(e.url)}</td>
+        <td>${formatBytes(e.size_bytes)}</td>
+        <td><span style="font-family:var(--font-display);font-size:12px">${e.ttl_remaining}s</span></td>
+        <td style="color:var(--muted)">${new Date(e.expires * 1000).toLocaleTimeString()}</td>
+      </tr>`).join('');
+  } catch(e) {}
+}
+
+async function clearCache() {
+  if (!confirm('Clear all cached entries?')) return;
+  await fetch('/api/cache/clear', { method: 'POST' });
+  fetchCache(); fetchStats();
+}
+
+// ── Logs ──
+async function fetchLogs() {
+  try {
+    const r = await fetch('/api/logs');
+    const d = await r.json();
+    _logs = d.lines;
+    renderLogs();
+  } catch(e) {}
+}
+
+function renderLogs() {
+  const filter = document.getElementById('log-filter').value.toLowerCase();
+  const box = document.getElementById('log-box');
+  const lines = filter ? _logs.filter(l => l.toLowerCase().includes(filter)) : _logs;
+  box.innerHTML = lines.map(line => {
+    let cls = 'log-INFO';
+    if (line.includes('[CACHE')) cls = 'log-CACHE';
+    else if (line.includes('[BLOCK')) cls = 'log-BLOCK';
+    else if (line.includes('[ERROR')) cls = 'log-ERROR';
+    else if (line.includes('[ADMIN')) cls = 'log-ADMIN';
+    else if (line.includes('[WARN ')) cls = 'log-WARN';
+    return `<div class="${cls}">${escapeHtml(line)}</div>`;
+  }).join('');
+  if (document.getElementById('autoscroll').checked) box.scrollTop = box.scrollHeight;
+}
+
+// ── Blacklist ──
+async function fetchBlacklist() {
+  try {
+    const r = await fetch('/api/blacklist');
+    const d = await r.json();
+
+    const urlTbody = document.getElementById('bl-url-tbody');
+    urlTbody.innerHTML = d.urls.length
+      ? d.urls.map(u => `<tr>
+          <td><span class="badge-pill badge-url"><i class="bi bi-link-45deg"></i>${escapeHtml(u)}</span></td>
+          <td style="text-align:right">
+            <button class="btn-sm-action btn-danger-custom" style="padding:2px 8px;font-size:11px"
+              onclick="removeBlacklist('url','${escapeHtml(u)}')">
+              <i class="bi bi-trash3"></i> Remove
+            </button>
+          </td></tr>`).join('')
+      : '<tr><td class="empty" colspan="2">No blocked URLs</td></tr>';
+
+    const ipTbody = document.getElementById('bl-ip-tbody');
+    ipTbody.innerHTML = d.ips.length
+      ? d.ips.map(ip => `<tr>
+          <td><span class="badge-pill badge-ip"><i class="bi bi-hdd-network"></i>${escapeHtml(ip)}</span></td>
+          <td style="text-align:right">
+            <button class="btn-sm-action btn-danger-custom" style="padding:2px 8px;font-size:11px"
+              onclick="removeBlacklist('ip','${escapeHtml(ip)}')">
+              <i class="bi bi-trash3"></i> Remove
+            </button>
+          </td></tr>`).join('')
+      : '<tr><td class="empty" colspan="2">No blocked IPs</td></tr>';
+  } catch(e) {}
+}
+
+async function addBlacklist() {
+  const value = document.getElementById('bl-value').value.trim();
+  const kind  = document.getElementById('bl-kind').value;
+  if (!value) return;
+  await fetch('/api/blacklist/add', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ kind, value }),
+  });
+  document.getElementById('bl-value').value = '';
+  fetchBlacklist(); fetchStats();
+}
+
+async function removeBlacklist(kind, value) {
+  await fetch('/api/blacklist/remove', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ kind, value }),
+  });
+  fetchBlacklist(); fetchStats();
+}
+
+// ── Helpers ──
+function escapeHtml(s) {
+  return String(s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;')
+    .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function formatBytes(b) {
+  if (b < 1024) return b + ' B';
+  if (b < 1048576) return (b/1024).toFixed(1) + ' KB';
+  return (b/1048576).toFixed(1) + ' MB';
+}
+
+// ── Auto-refresh ──
+fetchStats();
+fetchOverviewLogs();
+setInterval(() => {
+  fetchStats();
+  fetchOverviewLogs();
+  const vis = document.querySelector('.section.visible');
+  if (vis) {
+    if (vis.id === 'section-logs')      fetchLogs();
+    if (vis.id === 'section-cache')     fetchCache();
+    if (vis.id === 'section-blacklist') fetchBlacklist();
+  }
+}, 3000);
+</script>
+</body>
+</html>
